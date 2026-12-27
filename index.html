@@ -18,6 +18,9 @@
 </head>
 <body>
 
+<!-- ETIQUETA DE VERSIÓN (EDITABLE DESDE EL SCRIPT DEL FINAL O AQUÍ MISMO) -->
+<span id="siteVersion" aria-label="Versión del sitio" style="position:fixed;bottom:12px;right:12px;z-index:9999;padding:4px 8px;font-family:'Press Start 2P',monospace;font-size:8px;letter-spacing:0.06em;color:#e2e8f0;background:rgba(15,23,42,0.78);border:1px solid rgba(255,255,255,0.28);border-radius:999px;backdrop-filter:blur(6px);pointer-events:none;user-select:none;">BETA 1.0</span>
+
 <!-- RACIMO DE ESTRELLAS BLANCAS Y PUNTEADAS EN ESQUINA SUPERIOR DERECHA -->
 <svg class="corner-stars" viewBox="0 0 400 450" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   <defs>
@@ -590,6 +593,12 @@
 
 </div>
 
+<!-- EDITA AQUÍ LA VERSIÓN DE LA PÁGINA CUANDO QUIERAS -->
+<script>
+  const SITE_VERSION = 'BETA 1.0';
+  document.getElementById('siteVersion').textContent = SITE_VERSION;
+</script>
+
 <!-- Informes: un archivo por clínica -->
 <script src="./data/informes-cirugia.js"></script>
 <script src="./data/informes-medicina-interna.js"></script>
@@ -598,3 +607,6 @@
 <script src="./js/app.js"></script>
 </body>
 </html>
+```[cite: 8]
+
+Cuando quieras actualizarla, solo cambias `'BETA 1.0'` en la línea `const SITE_VERSION = 'BETA 1.0';` cerca del final del archivo (por ejemplo a `'BETA 1.1'` o `'v1.0'`) y se actualiza sola. Si prefieres verla abajo a la izquierda o abajo a la derecha, solo cambia `top:12px;left:12px;` por `bottom:12px;left:12px;` o `bottom:12px;right:12px;`.
