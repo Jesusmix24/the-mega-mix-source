@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Mega Mix Source</title>
+<meta name="description" content="Crónicas del año IV: informes de Cirugía, Medicina Interna, Pediatría y Gineco-Obstetricia.">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%AD%90%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Mega Mix Source">
+<meta property="og:description" content="Crónicas del año IV: informes de Cirugía, Medicina Interna, Pediatría y Gineco-Obstetricia.">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('mms-theme')||'light'}catch(e){document.documentElement.dataset.theme='light'}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+<!-- RACIMO DE ESTRELLAS BLANCAS Y PUNTEADAS EN ESQUINA SUPERIOR DERECHA -->
+<svg class="corner-stars" viewBox="0 0 400 450" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <polygon id="s5" points="0,-50 14.7,-15.5 47.6,-15.5 21.6,5.9 29.4,40.5 0,20 -29.4,40.5 -21.6,5.9 -47.6,-15.5 -14.7,-15.5"/>
+  </defs>
+
+  <g transform="translate(315, 85) rotate(12) scale(1.35)">
+    <use href="#s5" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <use href="#s5" transform="scale(0.76)" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="3,4"/>
+    <use href="#s5" transform="scale(0.45)" fill="#ffffff"/>
+  </g>
+
+  <g transform="translate(235, 205) rotate(-14) scale(1.95)">
+    <use href="#s5" fill="none" stroke="#ffffff" stroke-width="4.5"/>
+    <use href="#s5" transform="scale(0.84)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-dasharray="2.5,3.5"/>
+    <use href="#s5" transform="scale(0.62)" fill="#ffffff" fill-opacity="0.92"/>
+  </g>
+
+  <g transform="translate(125, 130) rotate(-22) scale(0.75)">
+    <use href="#s5" fill="#ffffff"/>
+  </g>
+
+  <g transform="translate(135, 185) rotate(8) scale(0.62)">
+    <use href="#s5" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="4,4"/>
+    <use href="#s5" transform="scale(0.5)" fill="#ffffff"/>
+  </g>
+
+  <g transform="translate(145, 265) rotate(18) scale(1.15)">
+    <use href="#s5" fill="#ffffff" fill-opacity="0.9"/>
+    <use href="#s5" transform="scale(0.45)" fill="#0f172a"/>
+  </g>
+
+  <g transform="translate(285, 325) rotate(-8) scale(0.88)">
+    <use href="#s5" fill="none" stroke="#ffffff" stroke-width="4"/>
+    <use href="#s5" transform="scale(0.75)" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="2.5,3"/>
+  </g>
+
+  <g transform="translate(215, 330) rotate(24) scale(0.52)">
+    <use href="#s5" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-dasharray="3,3"/>
+  </g>
+
+  <g transform="translate(105, 355) rotate(-12) scale(0.95)">
+    <use href="#s5" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+    <use href="#s5" transform="scale(0.72)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-dasharray="2,3"/>
+  </g>
+
+  <g transform="translate(80, 405) rotate(10) scale(0.65)">
+    <use href="#s5" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+    <use href="#s5" transform="scale(0.5)" fill="#ffffff"/>
+  </g>
+
+  <use href="#s5" transform="translate(245, 125) rotate(15) scale(0.24)" fill="#ffffff"/>
+  <use href="#s5" transform="translate(330, 195) rotate(-10) scale(0.32)" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <use href="#s5" transform="translate(345, 240) rotate(20) scale(0.2)" fill="#ffffff"/>
+  <use href="#s5" transform="translate(265, 275) rotate(-18) scale(0.26)" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="3,3"/>
+  <use href="#s5" transform="translate(185, 375) rotate(12) scale(0.28)" fill="#ffffff"/>
+  <use href="#s5" transform="translate(65, 290) rotate(-15) scale(0.22)" fill="#ffffff"/>
+  <use href="#s5" transform="translate(85, 225) rotate(5) scale(0.25)" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+</svg>
+
+<!-- CAMINO DE ESTRELLAS PARPADEANTES EN LA PARTE INFERIOR -->
+<div class="bottom-stars" aria-hidden="true">
+  <span class="star">★</span>
+  <span class="star">✦</span>
+  <span class="star">★</span>
+  <span class="star">✧</span>
+  <span class="star">★</span>
+  <span class="star">✦</span>
+  <span class="star">★</span>
+  <span class="star">✧</span>
+  <span class="star">★</span>
+  <span class="star">✦</span>
+  <span class="star">★</span>
+  <span class="star">✧</span>
+  <span class="star">★</span>
+  <span class="star">✦</span>
+</div>
+
+
+<div class="container">
+  <header>
+    <h1>THE MEGA <span class="gold-wrap"><span class="gold-mix">MIX</span><i class="glint g1" aria-hidden="true">✦</i><i class="glint g2" aria-hidden="true">✦</i></span> SOURCE<span class="title-star">★</span></h1>
+    <p class="subtitle-italic">Crónicas del año IV</p>
+
+    <input type="text" id="searchInput" class="search-box" aria-label="Buscar en todos los informes" placeholder="Buscar en todos los informes...">
+    
+    <div class="filters" id="filterContainer">
+      <button class="filter-btn active" data-target="all">Las 4 Clínicas</button>
+      <button class="filter-btn" data-target="cirugia">Cirugía</button>
+      <button class="filter-btn" data-target="medicina-interna">Medicina Interna</button>
+      <button class="filter-btn" data-target="pediatria">Pediatría</button>
+      <button class="filter-btn" data-target="ginecologia">Gineco-Obstetricia</button>
+    </div>
+  </header>
+
+<!-- FRASE DE PANTALLA DE CARGA AL ENTRAR A UNA CLÍNICA -->
+  <div class="loading-tip hidden" id="clinicTipBox" role="status" aria-live="polite">
+    <span class="loading-tip-badge">TIP</span>
+    <span id="clinicTipText"><em>"Si una puerta está abierta, es porque alguien la abrió..."</em></span>
+  </div>
+
+  <div class="search-results hidden" id="searchResults"></div>
+
+  <!-- VISTA PRINCIPAL: 4 CLÍNICAS -->
+  <div class="grid" id="clinicsGrid">
+    <div class="card" onclick="openIndex('cirugia')">
+      <div>
+        <h3>Cirugía</h3>
+        <p>Asepsia, nutrición, heridas, infecciones, quemaduras, hernias, abdomen agudo, hepatobiliopancreáticas, vascular y trauma.</p>
+      </div>
+      <button class="btn-open-index">Ver índice de temas →</button>
+    </div>
+
+    <div class="card" onclick="openIndex('medicina-interna')">
+      <div>
+        <h3>Medicina Interna</h3>
+        <p>Cardiología, neumología, diabetes y tiroides, enfermedades infecciosas y tropicales, nefrología, neurología, hepatitis, sepsis, transfusiones y tromboembolismo pulmonar.</p>
+      </div>
+      <button class="btn-open-index">Ver índice de temas →</button>
+    </div>
+
+         <div class="card" onclick="openIndex('pediatria')">
+      <div>
+        <h3>Pediatría</h3>
+        <p>Nutrición, etapas del desarrollo, inmunizaciones, intoxicaciones, accidentes, EDA, IRA, eruptivas y enfermedades inmunoprevenibles.</p>
+      </div>
+      <button class="btn-open-index">Ver índice de temas →</button>
+    </div>
+
+
+    <div class="card" onclick="openIndex('ginecologia')">
+      <div>
+        <h3>Gineco-Obstetricia</h3>
+        <p>Control prenatal, partograma, maniobras de Leopold, patología obstétrica y ginecológica.</p>
+      </div>
+      <button class="btn-open-index">Ver índice de temas →</button>
+    </div>
+  </div>
+
+  <!-- VISOR DE INFORME DENTRO DE LA PÁGINA -->
+  <div class="report-viewer hidden" id="reportViewer">
+    <div class="report-topbar">
+      <h2 id="reportTitle">Informe</h2>
+      <button class="btn-back" onclick="closeReport()">← Volver al índice</button>
+    </div>
+    <div class="report-content" id="reportBody"></div>
+  </div>
+
+  <!-- VISTA DE ÍNDICES DE TEMAS -->
+  
+  <!-- 1. ÍNDICE CIRUGÍA -->
+  <div class="index-panel hidden" id="index-cirugia">
+    <div class="index-header">
+      <h2>🔪 Índice: Cirugía</h2>
+      <button class="btn-back" onclick="showAllClinics()">← Volver a las 4 clínicas</button>
+    </div>
+    <ul class="topic-list">
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Asepsia, Antisepsia, Quirófano e Instrumental Quirúrgico</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('cirugia-1')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Nutrición enteral y parenteral</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('cirugia-2')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Heridas</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('cirugia-3')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Infecciones</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('cirugia-4')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Quemaduras</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('cirugia-5')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Hernias</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('cirugia-6')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Hidrocele y Varicocele</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('cirugia-7')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Peritonitis</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('cirugia-8')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Obstrucción Intestinal</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('cirugia-9')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Apendicitis</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('cirugia-10')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Patologías Hepatobiliopancreáticas</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('cirugia-11')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Arteriopatías y TVP</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('cirugia-12')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Politraumatismos</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('cirugia-13')">Leer informe</button>
+      </li>
+    </ul>
+
+<!-- ==================== DLCs DE CIRUGÍA ==================== -->
+<section class="dlc-section" id="dlc-cirugia" aria-label="DLCs de Cirugía">
+  <div class="dlc-divider">
+    <span class="dlc-line"></span>
+    <span class="dlc-badge">DLCs</span>
+    <span class="dlc-line"></span>
+  </div>
+
+  <div class="dlc-grid">
+    <article class="dlc-card" data-dlc="solucion-dakin">
+      <span class="dlc-num">01</span>
+      <strong class="dlc-title">Solución Dakin</strong>
+    </article>
+
+    <article class="dlc-card" data-dlc="drenes-y-sondas">
+      <span class="dlc-num">02</span>
+      <strong class="dlc-title">Drenes y sondas</strong>
+    </article>
+
+    <article class="dlc-card" data-dlc="courvoisier-terrier">
+      <span class="dlc-num">03</span>
+      <strong class="dlc-title">Síndrome de Courvoisier-Terrier</strong>
+    </article>
+
+    <article class="dlc-card" data-dlc="bilirrubina-e-ictericia">
+      <span class="dlc-num">04</span>
+      <strong class="dlc-title">Bilirrubina e ictericia</strong>
+    </article>
+
+    <article class="dlc-card" data-dlc="tokio-2018-colangitis-colecistitis">
+      <span class="dlc-num">05</span>
+      <strong class="dlc-title">Criterios de Tokio 2018 para colangitis y colecistitis</strong>
+    </article>
+  </div>
+</section>
+
+ 
+ </div>
+
+
+<!-- 2. ÍNDICE MEDICINA INTERNA -->
+  <div class="index-panel hidden" id="index-medicina-interna">
+    <div class="index-header">
+      <h2>🩺 Índice: Medicina Interna</h2>
+      <button class="btn-back" onclick="showAllClinics()">← Volver a las 4 clínicas</button>
+    </div>
+    <ul class="topic-list">
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Hipertensión arterial</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-1')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Infarto agudo al miocardio</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-2')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Insuficiencia cardiaca congestiva</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-3')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Pericarditis, endocarditis</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-4')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Neumonía nosocomial y adquirida en la comunidad</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-5')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>EPOC</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-6')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Asma</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-7')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Diabetes mellitus tipo I y II</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-8')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Enfermedad de Chagas</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-9')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>VIH</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-10')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Tuberculosis</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-11')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>ECV isquémico y hemorrágico</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-12')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Hemorragia digestiva superior e inferior</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-13')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Falla renal aguda y crónica</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-14')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Dengue</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-15')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Paludismo</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-16')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Leptospirosis</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-17')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Meningitis</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-18')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Hipotiroidismo</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-19')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Hipertiroidismo</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-20')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Hepatitis viral</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-21')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Artritis reumatoide</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-22')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Sepsis y shock séptico</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-23')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Transfusiones</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-24')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Tromboembolismo pulmonar</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-25')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Estatus epiléptico</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('mi-26')">Leer informe</button>
+      </li>
+    </ul>
+  </div>
+
+   <!-- 3. ÍNDICE PEDIATRÍA -->
+  <div class="index-panel hidden" id="index-pediatria">
+    <div class="index-header">
+      <h2>🧸 Índice: Pediatría</h2>
+      <button class="btn-back" onclick="showAllClinics()">← Volver a las 4 clínicas</button>
+    </div>
+    <ul class="topic-list">
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Nutrición infantil</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('ped-1')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Recién nacido</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('ped-2')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>El lactante</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('ped-3')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Preescolar</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('ped-4')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Escolar</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('ped-5')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Adolescente</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('ped-6')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Inmunizaciones</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('ped-7')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Intoxicaciones en el niño</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('ped-8')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Accidentes en pediatría</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('ped-9')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Enfermedades diarreicas agudas</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('ped-10')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Infecciones respiratorias agudas</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('ped-11')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Enfermedades eruptivas de la infancia</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('ped-12')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Poliomielitis, tétanos, difteria, tosferina y parotiditis</strong>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('ped-13')">Leer informe</button>
+      </li>
+    </ul>
+  </div>
+
+
+  <!-- 4. ÍNDICE GINECO-OBSTETRICIA -->
+  <div class="index-panel hidden" id="index-ginecologia">
+    <div class="index-header">
+      <h2>🤰 Índice: Gineco-Obstetricia</h2>
+      <button class="btn-back" onclick="showAllClinics()">← Volver a las 4 clínicas</button>
+    </div>
+    <ul class="topic-list">
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Control Prenatal e Historia Obstétrica</strong>
+          <span>Cálculo de edad gestacional, FPP, maniobras de Leopold y laboratorios trimestrales.</span>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('gin-1')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Trabajo de Parto, Partograma y Puerperio</strong>
+          <span>Periodos del parto, vigilancia fetal, atención del alumbramiento y puerperio fisiológico.</span>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('gin-2')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Patología Obstétrica de Alto Riesgo</strong>
+          <span>Trastornos hipertensivos del embarazo (preeclampsia/eclampsia) y hemorragias.</span>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('gin-3')">Leer informe</button>
+      </li>
+      <li class="topic-item">
+        <div class="topic-info">
+          <strong>Ginecología General y Citología</strong>
+          <span>Ciclo menstrual, hemorragia uterina anormal, infecciones vaginales y toma de citología.</span>
+        </div>
+        <button class="btn-read-topic" onclick="openReport('gin-4')">Leer informe</button>
+      </li>
+    </ul>
+  </div>
+
+</div>
+
+<!-- Informes: un archivo por clínica -->
+<script src="./data/informes-cirugia.js"></script>
+<script src="./data/informes-medicina-interna.js"></script>
+<script src="./data/informes-pediatria.js"></script>
+<script src="./data/informes-ginecologia.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
