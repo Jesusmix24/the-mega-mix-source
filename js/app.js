@@ -67,7 +67,8 @@ const FRASES_MEDICINA_INTERNA = [
     "Que no rien a carcajadas yaaa",
     "Ah si?, y a mi que me importa!",
     "Pero ya hiciste una ficha al respecto?",
-    "Un sellito que me regales por ahi no tendras"
+    "Un sellito que me regales por ahi no tendras",
+    "¿Será que le dieron de alta al chichobelo?"
   ];
 
   let ultimoIndicePediatria = -1;
