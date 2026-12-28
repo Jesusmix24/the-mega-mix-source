@@ -1409,6 +1409,325 @@ Object.assign(window.informes, {
       <p>Finalmente, esta etapa se define por una elevada plasticidad cerebral, caracterizada por una sinaptogénesis masiva seguida de un proceso de poda sináptica programada hacia los dos años, donde el cerebro elimina los circuitos neurales redundantes y optimiza las vías neuronales estimuladas por el entorno para consolidar las funciones cognitivas, conductuales y del lenguaje.</p>
     `
   },
+  'ped-4': {
+    title: 'Etapa preescolar',
+    html: `
+      <h3>ETAPA PREESCOLAR</h3>
+      <p>La etapa preescolar es un período decisivo en el crecimiento y desarrollo del ser humano. El niño gana autonomía, perfecciona sus habilidades motoras, amplía su lenguaje y aprende a relacionarse con otros. Este informe describe su epidemiología, somatometría, examen físico, desarrollo y los principales cuidados preventivos.</p>
+
+      <h4>Definición</h4>
+      <p>En pediatría, la etapa preescolar comprende aproximadamente desde los 2 hasta los 5 años de edad (algunos autores la extienden hasta antes de cumplir los 6). Es una fase de transición en la que el niño busca activamente su independencia mientras consolida sus habilidades motoras, comunicativas, cognitivas y sociales.</p>
+
+      <h4>Epidemiología</h4>
+      <p>Estudia la frecuencia, distribución y factores determinantes de la salud y la enfermedad en los niños de esta edad. El preescolar se enferma con frecuencia porque su sistema inmunitario está en maduración y aumenta su contacto con otros niños; con cada exposición y con las vacunas va adquiriendo inmunidad.</p>
+
+      <h4>Factores de riesgo</h4>
+      <ul>
+        <li>Asistencia a guarderías o centros de educación inicial.</li>
+        <li>Exposición al humo de tabaco.</li>
+        <li>Bajo nivel socioeconómico y hacinamiento.</li>
+        <li>Esquema de vacunación incompleto.</li>
+        <li>Malnutrición (por déficit o por exceso).</li>
+        <li>Falta de agua potable y saneamiento adecuado.</li>
+      </ul>
+
+      <h4>Morbilidad</h4>
+      <p>Entre los problemas de salud más comunes se encuentran:</p>
+      <ul>
+        <li><b>Respiratorios:</b> resfriado común, faringitis, bronquitis, sinusitis, neumonía y asma.</li>
+        <li><b>Del oído:</b> otitis media y otalgia.</li>
+        <li><b>Digestivos:</b> diarrea aguda y parasitosis intestinal.</li>
+        <li><b>Urinarios:</b> infección de las vías urinarias.</li>
+        <li><b>De la piel:</b> impétigo, escabiosis y otras infecciones.</li>
+        <li><b>Nutricionales:</b> desnutrición, sobrepeso, obesidad y anemia por falta de hierro.</li>
+        <li><b>Lesiones:</b> caídas, quemaduras, intoxicaciones y atragantamientos.</li>
+      </ul>
+
+      <h4>Mortalidad</h4>
+      <p>Según la Organización Mundial de la Salud (OMS), las principales causas de muerte en los menores de 5 años son las complicaciones del parto prematuro, la asfixia o traumatismo al nacer, la neumonía, las anomalías congénitas, la diarrea y el paludismo. La prematuridad y la asfixia afectan sobre todo al recién nacido; después del primer año cobran mayor peso las enfermedades infecciosas y las lesiones (ahogamientos, accidentes de tránsito, quemaduras). La desnutrición agrava el riesgo de morir por infecciones.</p>
+
+      <h4>Somatometría</h4>
+      <p>Es la medición de los parámetros físicos o antropométricos del niño. Permite evaluar su crecimiento y estado nutricional y detectar alteraciones a tiempo.</p>
+
+      <h4>Parámetros</h4>
+      <ul>
+        <li><b>Peso:</b> se mide con balanza calibrada, con ropa ligera y sin zapatos.</li>
+        <li><b>Talla:</b> a partir de los 2 años se mide de pie, con tallímetro, con la cabeza, espalda, glúteos y talones alineados.</li>
+        <li><b>Perímetro cefálico:</b> se mide con cinta no elástica, pasando sobre la glabela y la prominencia occipital.</li>
+        <li><b>Circunferencia braquial:</b> se mide en el punto medio entre el acromion y el olécranon, con el brazo relajado.</li>
+        <li><b>Índice de masa corporal (IMC):</b> peso (kg) dividido entre la talla en metros al cuadrado; se interpreta según edad y sexo.</li>
+      </ul>
+
+      <h4>Valores promedio orientativos (patrones OMS)</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Edad</th>
+            <th>Peso niños (kg)</th>
+            <th>Peso niñas (kg)</th>
+            <th>Talla niños (cm)</th>
+            <th>Talla niñas (cm)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2 años</td>
+            <td>12,2</td>
+            <td>11,5</td>
+            <td>87,1</td>
+            <td>85,7</td>
+          </tr>
+          <tr>
+            <td>3 años</td>
+            <td>14,3</td>
+            <td>13,9</td>
+            <td>96,1</td>
+            <td>95,1</td>
+          </tr>
+          <tr>
+            <td>4 años</td>
+            <td>16,3</td>
+            <td>16,1</td>
+            <td>103,3</td>
+            <td>102,7</td>
+          </tr>
+          <tr>
+            <td>5 años</td>
+            <td>18,3</td>
+            <td>18,2</td>
+            <td>110,0</td>
+            <td>109,4</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Edad</th>
+            <th>Perímetro cefálico niños (cm)</th>
+            <th>Perímetro cefálico niñas (cm)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2 años</td>
+            <td>48,3</td>
+            <td>47,2</td>
+          </tr>
+          <tr>
+            <td>3 años</td>
+            <td>49,5</td>
+            <td>48,5</td>
+          </tr>
+          <tr>
+            <td>4 años</td>
+            <td>50,2</td>
+            <td>49,3</td>
+          </tr>
+          <tr>
+            <td>5 años</td>
+            <td>50,7</td>
+            <td>49,9</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Circunferencia braquial como tamizaje de desnutrición aguda (de 6 a 59 meses): menor de 11,5 cm indica desnutrición aguda grave y de 11,5 a menos de 12,5 cm, desnutrición aguda moderada. Una medida de 12,5 cm o más no descarta otras alteraciones nutricionales.</p>
+
+      <h4>Ritmo de crecimiento</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Edad</th>
+            <th>Aumento de peso</th>
+            <th>Aumento de talla</th>
+            <th>Perímetro cefálico</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2 a 3 años</td>
+            <td>2 a 3 kg por año</td>
+            <td>8 a 9 cm por año</td>
+            <td>Cerca de 1 cm por año</td>
+          </tr>
+          <tr>
+            <td>3 a 5 años</td>
+            <td>Cerca de 2 kg por año</td>
+            <td>6 a 7 cm por año</td>
+            <td>Menos de 1 cm por año</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Referencias utilizadas en Venezuela</h4>
+      <p>En Venezuela se emplean las gráficas del Instituto Nacional de Nutrición (INN), basadas en los patrones de la OMS (peso para la edad, talla para la edad y peso para la talla), y las tablas de Fundacredesa, con valores de referencia de la población venezolana. Cada medición debe compararse según edad y sexo, y es más útil el seguimiento en el tiempo que un valor aislado.</p>
+
+      <h4>Examen físico</h4>
+      <p>Debe realizarse en un ambiente tranquilo, con el niño acompañado de su representante y explicándole cada paso con palabras sencillas. Conviene dejar para el final lo que más molesta (oídos y boca).</p>
+
+      <h4>Técnicas de exploración</h4>
+      <ul>
+        <li><b>Inspección:</b> observación del aspecto general, piel, postura, marcha, respiración y conducta.</li>
+        <li><b>Palpación:</b> exploración con las manos de ganglios, abdomen, pulsos y temperatura de la piel.</li>
+        <li><b>Percusión:</b> golpes suaves para valorar la sonoridad del tórax y el abdomen.</li>
+        <li><b>Auscultación:</b> escucha con estetoscopio del corazón, pulmones y abdomen.</li>
+      </ul>
+
+      <h4>Signos vitales normales</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Signo vital (en reposo, despierto)</th>
+            <th>2 años</th>
+            <th>3 a 5 años</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Frecuencia cardíaca (lat/min)</td>
+            <td>98 a 140</td>
+            <td>80 a 120</td>
+          </tr>
+          <tr>
+            <td>Frecuencia respiratoria (resp/min)</td>
+            <td>24 a 40</td>
+            <td>22 a 34</td>
+          </tr>
+          <tr>
+            <td>Presión arterial (mmHg)</td>
+            <td>86-106 / 42-63</td>
+            <td>89-112 / 46-72</td>
+          </tr>
+          <tr>
+            <td>Temperatura axilar (°C)</td>
+            <td>36,0 a 37,4</td>
+            <td>36,0 a 37,4</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Exploración por regiones</h4>
+      <ul>
+        <li><b>Cabeza y cuello:</b> forma del cráneo, cabello, ganglios.</li>
+        <li><b>Ojos:</b> agudeza visual, alineación ocular (descartar estrabismo).</li>
+        <li><b>Oídos y audición:</b> tímpanos y respuesta a sonidos.</li>
+        <li><b>Boca:</b> dentición temporal completa (20 dientes, hacia los 3 años), caries y amígdalas.</li>
+        <li><b>Tórax:</b> ruidos respiratorios y cardíacos.</li>
+        <li><b>Abdomen:</b> es normal cierta prominencia; descartar masas o visceromegalias.</li>
+        <li><b>Genitales:</b> exploración respetando el pudor, con el representante presente.</li>
+        <li><b>Extremidades y columna:</b> marcha, simetría y postura; pueden ser fisiológicos el genu valgo y el pie plano flexible.</li>
+        <li><b>Piel:</b> lesiones, palidez, signos de infección o de maltrato.</li>
+      </ul>
+
+      <h4>Desarrollo</h4>
+      <p>Durante los primeros 5 años el cerebro crece y madura a gran velocidad (a los 5 años alcanza alrededor del 90 % del tamaño adulto). Las edades señaladas son orientativas, pues cada niño tiene su propio ritmo.</p>
+
+      <h4>Desarrollo motor grueso</h4>
+      <ul>
+        <li><b>2 años:</b> corre, patea una pelota y sube escalones con apoyo.</li>
+        <li><b>3 años:</b> pedalea un triciclo, salta con ambos pies y sube escaleras alternando los pies.</li>
+        <li><b>4 años:</b> salta en un pie, atrapa una pelota que rebota y maneja bien el triciclo.</li>
+        <li><b>5 años:</b> hace equilibrio en un pie varios segundos, camina en línea apoyando talón y punta, y salta alternando los pies.</li>
+      </ul>
+
+      <h4>Desarrollo motor fino</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Edad</th>
+            <th>Habilidades</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2 años</td>
+            <td>Manipula objetos pequeños con mayor precisión, usa la cuchara, pasa páginas y arma torres de cubos.</td>
+          </tr>
+          <tr>
+            <td>3 años</td>
+            <td>Copia un círculo, dibuja una persona con algunas partes y comienza a usar tijeras de punta roma.</td>
+          </tr>
+          <tr>
+            <td>4 años</td>
+            <td>Copia una cruz y comienza a copiar un cuadrado, corta en línea recta y se viste con poca ayuda.</td>
+          </tr>
+          <tr>
+            <td>5 años</td>
+            <td>Copia un triángulo, abotona, unta con un cuchillo y escribe algunas letras.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Desarrollo del lenguaje</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Edad</th>
+            <th>Habilidades</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2 años</td>
+            <td>Usa al menos 50 palabras aproximadamente y une dos ("quiero agua"); señala partes del cuerpo.</td>
+          </tr>
+          <tr>
+            <td>3 años</td>
+            <td>Forma oraciones de tres palabras o más, usa plurales y pronombres; los extraños le entienden la mayor parte del tiempo.</td>
+          </tr>
+          <tr>
+            <td>4 años</td>
+            <td>Forma oraciones de cuatro o más palabras, nombra colores, sigue órdenes de varios pasos y disfruta rimas.</td>
+          </tr>
+          <tr>
+            <td>5 años</td>
+            <td>Cuenta hasta 10, narra historias, responde preguntas de "por qué" y comprende nociones de tiempo.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Desarrollo cognitivo</h4>
+      <p>Según Jean Piaget, el preescolar se encuentra en la etapa preoperacional (de 2 a 7 años): desarrolla el pensamiento simbólico y el juego de imitación, muestra egocentrismo (le cuesta ver otro punto de vista), atribuye vida a los objetos (animismo) y aún no domina el razonamiento lógico.</p>
+
+      <h4>Desarrollo personal y social</h4>
+      <p>Es el conjunto de capacidades que permiten al niño establecer relaciones significativas; depende del afecto familiar, el ambiente, la escuela y la salud.</p>
+      <ul>
+        <li><b>2 años:</b> juega junto a otros niños, imita a los adultos y manifiesta su voluntad con rabietas.</li>
+        <li><b>3 años:</b> comienza el juego compartido, se separa con más facilidad de sus padres y expresa emociones.</li>
+        <li><b>4 años:</b> juega en grupo, representa roles y consuela a otros.</li>
+        <li><b>5 años:</b> sigue reglas, respeta turnos, hace amigos y realiza tareas sencillas en el hogar.</li>
+      </ul>
+
+      <h4>Control de esfínteres</h4>
+      <p>Suele iniciarse entre los 2 y 3 años, cuando el niño muestra señales de madurez. El control diurno se logra primero; la enuresis nocturna puede considerarse normal hasta los 5 años. No debe forzarse ni castigarse.</p>
+
+      <h4>Cuidados y prevención</h4>
+      <ul>
+        <li><b>Alimentación:</b> variada, con frutas, verduras, proteínas, cereales y lácteos; 3 comidas y 2 meriendas; limitar azúcares, sal y ultraprocesados.</li>
+        <li><b>Sueño:</b> de 11 a 14 horas a los 2 años y de 10 a 13 horas de 3 a 5 años, incluidas las siestas.</li>
+        <li><b>Actividad física:</b> al menos 180 minutos diarios, repartidos en el día.</li>
+        <li><b>Pantallas:</b> no más de 1 hora al día entre los 2 y 4 años; a los 5 años, limitar su uso.</li>
+        <li><b>Vacunación:</b> revisar y completar el esquema nacional vigente, con sus refuerzos.</li>
+        <li><b>Salud bucal:</b> cepillado dos veces al día con pasta fluorada y control odontológico.</li>
+        <li><b>Higiene:</b> lavado de manos y consumo de agua segura.</li>
+        <li><b>Accidentes:</b> supervisión constante; guardar medicamentos y químicos, proteger ventanas y depósitos de agua, evitar alimentos con riesgo de atragantamiento y usar silla de retención en vehículos.</li>
+        <li><b>Control de niño sano:</b> cada 6 meses entre los 2 y 3 años y luego una vez al año, o según indique el pediatra.</li>
+      </ul>
+
+      <h4>Signos de alarma</h4>
+      <p>Se debe consultar al pediatra ante:</p>
+      <ul>
+        <li>Pérdida de habilidades que ya había adquirido (a cualquier edad).</li>
+        <li>No unir dos palabras a los 2 años.</li>
+        <li>Lenguaje que no se entiende a los 4 años.</li>
+        <li>No responder a su nombre o escaso contacto visual.</li>
+        <li>Caídas muy frecuentes o dificultad para caminar o correr.</li>
+        <li>Estancamiento o pérdida de peso, o crecimiento muy lento.</li>
+        <li>Requieren atención urgente: dificultad para respirar, convulsiones, decaimiento marcado, incapacidad para beber o signos de deshidratación.</li>
+      </ul>
+    `
+  },
   'ped-5': {
     title: 'Escolar',
     html: `
@@ -2349,6 +2668,727 @@ Object.assign(window.informes, {
       </ul>
     `
  },
+  'ped-7': {
+    title: 'Inmunizaciones',
+    html: `
+      <h3>INMUNIZACIONES EN PEDIATRÍA</h3>
+      <p><b>Niñas y niños de 0 a 9 años y adolescentes de 10 a 19 años.</b> La inmunización es una de las intervenciones de salud pública más exitosas y costo-efectivas. En pediatría es fundamental porque el sistema inmunitario del niño está en maduración y las vacunas lo preparan para defenderse antes de exponerse a enfermedades graves. En Venezuela se aplica a través del Programa Ampliado de Inmunizaciones (PAI). Este informe resume los conceptos básicos y los esquemas de vacunación en la infancia y la adolescencia.</p>
+
+      <h4>Conceptos básicos</h4>
+      <p><b>Inmunización:</b> proceso por el que una persona se hace resistente a una enfermedad, por contacto con ella o mediante la administración de anticuerpos o vacunas. <b>Vacuna:</b> preparado con microorganismos atenuados o inactivados, o con partes de ellos, que induce una respuesta inmunitaria protectora. <b>Antígeno:</b> sustancia que el sistema inmunitario reconoce como extraña y que desencadena una respuesta específica. <b>Anticuerpo:</b> proteína producida por las células plasmáticas (linfocitos B activados) para neutralizar un antígeno.</p>
+
+      <h4>Funciones de las vacunas</h4>
+      <ul>
+        <li>Estimular la producción de anticuerpos y la respuesta de los linfocitos T.</li>
+        <li>Crear memoria inmunológica para responder más rápido ante una nueva exposición.</li>
+        <li>Prevenir la enfermedad o sus formas graves, sus complicaciones y la muerte.</li>
+        <li>Generar inmunidad de grupo, que protege a quienes no pueden vacunarse.</li>
+        <li>Controlar, eliminar o erradicar enfermedades (por ejemplo, la viruela fue erradicada).</li>
+      </ul>
+
+      <h4>Tipos de inmunidad</h4>
+      <p>La <b>inmunidad innata</b> es la defensa con la que se nace (piel, mucosas, fagocitos, complemento); es rápida, inespecífica y sin memoria. La <b>inmunidad adquirida o adaptativa</b> es específica, tarda más y deja memoria; puede ser humoral (linfocitos B y anticuerpos) o celular (linfocitos T).</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Inmunidad adquirida</th>
+            <th>Natural</th>
+            <th>Artificial</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Activa (duradera, deja memoria)</b></td>
+            <td>Después de padecer la infección</td>
+            <td>Vacunas</td>
+          </tr>
+          <tr>
+            <td><b>Pasiva (temporal, sin memoria)</b></td>
+            <td>Anticuerpos por la placenta y la leche materna</td>
+            <td>Inmunoglobulinas y antitoxinas</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Clasificación de las vacunas</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Tipo</th>
+            <th>Características</th>
+            <th>Ejemplos</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Vivas atenuadas</b></td>
+            <td>Germen debilitado; respuesta fuerte y duradera. No se indican en inmunosupresión grave ni embarazo.</td>
+            <td>BCG, SRP, polio oral, rotavirus, fiebre amarilla, varicela</td>
+          </tr>
+          <tr>
+            <td><b>Inactivadas</b></td>
+            <td>Germen muerto; suelen requerir varias dosis y refuerzos.</td>
+            <td>Polio inyectable (VPI), hepatitis A, influenza inyectable, rabia, tos ferina de células enteras</td>
+          </tr>
+          <tr>
+            <td><b>Toxoides</b></td>
+            <td>Toxina inactivada; la defensa se dirige contra la toxina.</td>
+            <td>Difteria, tétanos</td>
+          </tr>
+          <tr>
+            <td><b>Subunidades, recombinantes y conjugadas</b></td>
+            <td>Usan solo una parte del germen (proteína o azúcar).</td>
+            <td>Hepatitis B, VPH, Hib, neumococo conjugado, meningococo, tos ferina acelular</td>
+          </tr>
+          <tr>
+            <td><b>ARN mensajero y vectores virales</b></td>
+            <td>Dan a las células la instrucción para fabricar un antígeno.</td>
+            <td>COVID-19</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Esquema de 0 a 9 años</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Edad</th>
+            <th>Vacuna (dosis)</th>
+            <th>Previene</th>
+            <th>Vía y sitio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Recién nacido</b></td>
+            <td><b>BCG</b> (única, 0,05 ml)</td>
+            <td>Formas graves de tuberculosis</td>
+            <td>Intradérmica, brazo derecho</td>
+          </tr>
+          <tr>
+            <td><b>Recién nacido (primeras 24 h)</b></td>
+            <td><b>Hepatitis B</b> (dosis neonatal, 0,5 ml)</td>
+            <td>Transmisión perinatal de hepatitis B</td>
+            <td>Intramuscular (IM), muslo</td>
+          </tr>
+          <tr>
+            <td><b>2 y 4 meses</b></td>
+            <td><b>Pentavalente</b> (1.ª y 2.ª; 0,5 ml) y <b>polio inyectable VPI</b> (1.ª y 2.ª; 0,5 ml)</td>
+            <td>Difteria, tétanos, tos ferina, hepatitis B, Hib y poliomielitis</td>
+            <td>IM, muslo</td>
+          </tr>
+          <tr>
+            <td><b>2 y 4 meses</b></td>
+            <td><b>Rotavirus</b> (1.ª y 2.ª; oral: 1,5 ml la de 2 dosis y 2 ml la de 3 dosis) y <b>neumococo conjugado</b> (1.ª y 2.ª; 0,5 ml)</td>
+            <td>Diarrea grave; neumonía, meningitis y otitis</td>
+            <td>Oral; IM</td>
+          </tr>
+          <tr>
+            <td><b>6 meses</b></td>
+            <td><b>Pentavalente</b> (3.ª; 0,5 ml) y <b>polio oral bOPV</b> (3.ª de polio; 2 gotas). <b>Rotavirus</b> 3.ª solo si es la vacuna de 3 dosis (2 ml).</td>
+            <td>Las mismas enfermedades</td>
+            <td>IM; oral</td>
+          </tr>
+          <tr>
+            <td><b>6 y 7 meses</b></td>
+            <td><b>Influenza</b> (2 dosis la primera vez, con 4 semanas de intervalo; luego anual según norma; generalmente 0,5 ml desde los 6 meses; algunas marcas usan 0,25 ml entre los 6 y 35 meses, como aparece en el PDF)</td>
+            <td>Influenza</td>
+            <td>IM</td>
+          </tr>
+          <tr>
+            <td><b>12 meses</b></td>
+            <td><b>SRP</b> (1.ª; 0,5 ml), <b>neumococo</b> (refuerzo; 0,5 ml), <b>fiebre amarilla</b> (única; 0,5 ml)</td>
+            <td>Sarampión, rubéola, parotiditis; neumococo; fiebre amarilla</td>
+            <td>Subcutánea (SC); IM; SC</td>
+          </tr>
+          <tr>
+            <td><b>18 meses</b></td>
+            <td><b>Pentavalente</b> (0,5 ml) y <b>polio</b> (1.er refuerzo; bOPV 2 gotas o VPI 0,5 ml)</td>
+            <td>Difteria, tétanos, tos ferina, polio y otras</td>
+            <td>IM; oral/IM</td>
+          </tr>
+          <tr>
+            <td><b>4 a 6 años</b></td>
+            <td><b>DPT</b> (0,5 ml) y <b>polio</b> (2.º refuerzo; bOPV 2 gotas o VPI 0,5 ml); <b>SRP</b> (2.ª dosis; 0,5 ml)</td>
+            <td>Difteria, tétanos, tos ferina, polio, sarampión, rubéola, parotiditis</td>
+            <td>IM, deltoides; oral/IM; SC</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><b>Nota:</b> la segunda dosis de SRP puede adelantarse (la Sociedad Venezolana de Puericultura y Pediatría, SVPP, la ha recomendado entre los 18 y 24 meses). El rotavirus tiene límite de edad: según el producto, la serie debe completarse antes de las 24 o 32 semanas. En el sector privado se usan combinaciones como la hexavalente (incluye VPI y tos ferina acelular). La disponibilidad puede variar.</p>
+
+      <h4>Esquema en la adolescencia (10 a 19 años)</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Vacuna</th>
+            <th>Dosis y edad</th>
+            <th>Vía y sitio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Toxoide tetánico-diftérico (dT)</b></td>
+            <td>Refuerzo a los 10–11 años. Si el esquema está incompleto: 0, 1 mes y 6–12 meses. Luego cada 10 años. Dosis: <b>0,5 ml</b>.</td>
+            <td>IM, deltoides</td>
+          </tr>
+          <tr>
+            <td><b>VPH</b></td>
+            <td>Desde los 9–10 años. Esquema público: dosis única en niñas de 10 años. La SVPP recomienda incluir a ambos sexos y más dosis según la edad. Dosis: <b>0,5 ml</b>.</td>
+            <td>IM, deltoides</td>
+          </tr>
+          <tr>
+            <td><b>Hepatitis B</b></td>
+            <td>Si no fue vacunado: 3 dosis (0, 1 y 6 meses). <b>0,5 ml con la presentación pediátrica; el límite de edad para pasar a 1 ml cambia según el fabricante.</b></td>
+            <td>IM, deltoides</td>
+          </tr>
+          <tr>
+            <td><b>SR o SRP</b></td>
+            <td>Sin antecedente: 2 dosis con 4 semanas de intervalo. Incompleto: 1 dosis. Dosis: <b>0,5 ml</b>.</td>
+            <td>SC, brazo</td>
+          </tr>
+          <tr>
+            <td><b>Influenza</b></td>
+            <td>Anual, sobre todo con factores de riesgo. Generalmente <b>0,5 ml</b> (algunas marcas usan 0,25 ml entre 6 y 35 meses).</td>
+            <td>IM, deltoides</td>
+          </tr>
+          <tr>
+            <td><b>Fiebre amarilla</b></td>
+            <td>Dosis única si no la recibió antes, según zona de riesgo o viaje. Dosis: <b>0,5 ml</b>.</td>
+            <td>SC, brazo</td>
+          </tr>
+          <tr>
+            <td><b>Embarazadas</b></td>
+            <td><b>dTpa</b> (<b>0,5 ml</b>) desde la semana 20; <b>influenza</b> (generalmente <b>0,5 ml</b>) en cualquier trimestre. No aplicar SR/SRP.</td>
+            <td>IM, deltoides</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Contraindicaciones y precauciones</h4>
+      <p><b>Contraindicaciones verdaderas:</b> anafilaxia a una dosis previa o a algún componente de la vacuna; vacunas vivas en inmunodeficiencia grave o embarazo; rotavirus ante antecedente de invaginación intestinal o inmunodeficiencia combinada grave; componente de tos ferina ante encefalopatía en los 7 días posteriores a una dosis previa. <b>Precaución:</b> ante una enfermedad aguda moderada o grave, con o sin fiebre, se pospone la vacuna hasta la mejoría. <b>Falsas contraindicaciones (sí se puede vacunar):</b> resfriado, diarrea leve o febrícula; tratamiento con antibióticos; lactancia materna y desnutrición; prematuridad (se vacuna según la edad cronológica; la BCG espera a que pese 2 kg); alergia leve al huevo para SRP e influenza.</p>
+
+      <h4>Reacciones posteriores a la vacunación</h4>
+      <p>La mayoría son leves y pasan en 1 a 3 días: dolor, enrojecimiento o induración en el sitio, fiebre e irritabilidad. La BCG deja una pequeña úlcera y luego una cicatriz. Son signos de alarma la dificultad para respirar, hinchazón de cara o labios, convulsiones, llanto inconsolable por más de 3 horas o fiebre muy alta. Todo evento supuestamente atribuible a la vacunación o inmunización (ESAVI) debe atenderse y notificarse.</p>
+
+      <h4>Aspectos prácticos</h4>
+      <p><b>Cadena de frío:</b> la mayoría de las vacunas se conservan entre 2 °C y 8 °C en el nivel local; algunas, como las que contienen toxoides o hepatitis B, nunca deben congelarse. Se pueden aplicar varias vacunas el mismo día en sitios distintos. Un esquema atrasado no se reinicia: se completa con las dosis que faltan. En cada consulta se debe revisar la tarjeta de vacunación y orientar a la familia.</p>
+    `
+  },
+     'ped-8': {
+    title: 'Intoxicaciones en el niño',
+    html: `
+      <h3>INTOXICACIONES EN EL NIÑO</h3>
+
+      <h4>Conceptos básicos</h4>
+      <ul>
+        <li><b>Tóxico:</b> sustancia natural o sintética capaz de provocar daño celular, disfunción orgánica o la muerte al interactuar con un organismo.</li>
+        <li><b>Toxina:</b> veneno de origen biológico sintetizado por seres vivos (bacterias, hongos, plantas o animales).</li>
+        <li><b>Intoxicación:</b> cuadro clínico de efectos adversos o sistémicos desencadenado por la exposición a un tóxico a través de cualquier vía.</li>
+      </ul>
+
+      <h4>Clasificación de los tóxicos</h4>
+      <ul>
+        <li><b>Por su naturaleza:</b> químicos, biológicos y físicos.</li>
+        <li><b>Por su órgano diana:</b> hepatotóxicos, nefrotóxicos, neurotóxicos, entre otros.</li>
+        <li><b>Por su efecto:</b> venenosos, irritantes o corrosivos, cancerígenos y mutagénicos.</li>
+      </ul>
+
+      <h4>Frecuencia en urgencias</h4>
+      <p>Aproximadamente 1 de cada 250 a 300 consultas en urgencias pediátricas se debe a la exposición a una sustancia potencialmente tóxica.</p>
+
+      <h4>Vías de penetración</h4>
+      <ul>
+        <li><b>Digestiva:</b> ingestión directa o por alimentos y agua contaminados. Es la más frecuente.</li>
+        <li><b>Respiratoria:</b> absorción por las vías aéreas y los alvéolos hacia la sangre.</li>
+        <li><b>Cutánea y mucosa:</b> absorción o lesión local de epidermis, dermis e hipodermis.</li>
+        <li><b>Parenteral:</b> inyecciones, mordeduras y picaduras.</li>
+      </ul>
+
+          <h4>Toxicocinética</h4>
+      <ul>
+        <li><b>Absorción:</b> paso del tóxico desde el sitio de exposición hacia la circulación sistémica. Los mecanismos principales son <b>difusión pasiva</b> (la más frecuente, a favor de gradiente y dependiente de liposolubilidad/ionización), <b>transporte activo</b> (mediado por transportadores, saturable y con gasto de ATP), <b>filtración</b> (a través de poros/canales para moléculas pequeñas hidrosolubles) y <b>endocitosis/pinocitosis</b> (vesículas para partículas o macromoléculas). Condicionada por vía de entrada, superficie de intercambio y efecto de primer paso hepático/intestinal.</li>
+        <li><b>Distribución:</b> transporte del tóxico por la sangre hacia órganos y tejidos, influido por el flujo sanguíneo, la unión a proteínas plasmáticas (p. ej., albúmina; solo la fracción libre es difusible/activa) y la afinidad tisular. Puede ocurrir acumulación o secuestro en reservorios (p. ej., tejido adiposo para lipofílicos, hueso para metales pesados o proteínas tisulares), lo que prolonga su semivida y puede generar toxicidad tardía ante movilización.</li>
+        <li><b>Biotransformación / Metabolismo (principalmente hepático):</b> modificación química para facilitar la excreción; puede producir detoxificación o bioactivación (metabolitos más reactivos o tóxicos).
+          <ul>
+            <li><b>Fase I (funcionalización):</b> expone o introduce grupos funcionales mediante oxidación, reducción o hidrólisis; destaca el sistema citocromo P450 (CYP450).</li>
+            <li><b>Fase II (conjugación):</b> acopla moléculas endógenas (p. ej., glucurónido, sulfato, glutatión, acetato) para aumentar la hidrosolubilidad.</li>
+            <li><b>Fase III (transporte/modificación terminal):</b> exportación activa de metabolitos (y fármacos/tóxicos intactos) mediante transportadores de membrana (p. ej., P-gp, MRP/BCRP) hacia bilis, orina o sangre para su aclaramiento.</li>
+          </ul>
+        </li>
+        <li><b>Eliminación / Excreción:</b> salida definitiva del tóxico y sus metabolitos.
+          <ul>
+            <li><b>Principal:</b> renal (filtración glomerular, secreción tubular activa y reabsorción tubular).</li>
+            <li><b>Secundarias:</b> biliar (con posible circulación enterohepática que retrasa la salida), fecal (fracción no absorbida más secreción biliar/intestinal) y pulmonar (gases y compuestos volátiles).</li>
+            <li><b>Menores / accesorias:</b> sudor, saliva, lágrimas y leche materna (relevante por exposición neonatal).</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h4>Tipos de intoxicación según la causa</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Tipo</th>
+            <th>Descripción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Accidentales</b></td>
+            <td>No intencionales; predominan en menores de 6 años por exploración y curiosidad.</td>
+          </tr>
+          <tr>
+            <td><b>Iatrogénicas</b></td>
+            <td>Errores de dosis o de administración: confundir mg con ml, repetir dosis, usar fármacos de adultos. Mayor riesgo en neonatos y lactantes.</td>
+          </tr>
+          <tr>
+            <td><b>Ambientales</b></td>
+            <td>Monóxido de carbono, plomo, mercurio, plaguicidas y humo de tabaco. El plomo puede dañar el sistema nervioso de forma silenciosa.</td>
+          </tr>
+          <tr>
+            <td><b>Rurales y endémicas</b></td>
+            <td>Organofosforados, herbicidas, rodenticidas, animales y plantas venenosas, metales en el agua.</td>
+          </tr>
+          <tr>
+            <td><b>Sociales</b></td>
+            <td>Alcohol, cannabis, inhalantes y otras drogas en adolescentes.</td>
+          </tr>
+          <tr>
+            <td><b>Intencionales</b></td>
+            <td>Intentos de suicidio (sobre todo adolescentes) o administración por terceros con intención de dañar.</td>
+          </tr>
+          <tr>
+            <td><b>Profesionales</b></td>
+            <td>Por exposición laboral, por ejemplo en trabajo infantil o adolescente.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Intoxicaciones más frecuentes según la edad</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Edad</th>
+            <th>Tóxicos principales</th>
+            <th>Características</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Menores de 5 años</b></td>
+            <td>Psicofármacos (benzodiacepinas), paracetamol, anticatarrales, detergentes, cáusticos, cosméticos, plaguicidas</td>
+            <td>Accidental, en el hogar; ligero predominio en varones</td>
+          </tr>
+          <tr>
+            <td><b>6 a 12 años</b></td>
+            <td>Fármacos y productos del hogar; errores de dosificación</td>
+            <td>Menos frecuente; juego o imitación</td>
+          </tr>
+          <tr>
+            <td><b>13 a 18 años</b></td>
+            <td>Benzodiacepinas y analgésicos; alcohol y cannabis</td>
+            <td>Intencional (más en mujeres) o recreativa</td>
+          </tr>
+          <tr>
+            <td><b>Cualquier edad</b></td>
+            <td>Monóxido de carbono</td>
+            <td>Braseros, calentadores defectuosos, vehículos en garajes cerrados</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Manifestaciones clínicas</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Sistema</th>
+            <th>Agudas</th>
+            <th>Crónicas</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Piel y mucosas</b></td>
+            <td>Eritema, urticaria, quemaduras, ampollas, sudoración</td>
+            <td>Cambios de pigmentación, queratosis, lesiones premalignas</td>
+          </tr>
+          <tr>
+            <td><b>Digestivo</b></td>
+            <td>Náuseas, vómitos, dolor, diarrea, hematemesis, colitis hemorrágica</td>
+            <td>Hepatomegalia, ictericia, fibrosis, malabsorción, anemia</td>
+          </tr>
+          <tr>
+            <td><b>Respiratorio</b></td>
+            <td>Tos, disnea, broncoespasmo, broncorrea, edema pulmonar, apnea</td>
+            <td>Bronquitis crónica, fibrosis pulmonar</td>
+          </tr>
+          <tr>
+            <td><b>Cardiovascular</b></td>
+            <td>Bradicardia o taquicardia, arritmias, hiper o hipotensión, colapso</td>
+            <td>Hipertensión, cardiomiopatía, enfermedad vascular periférica</td>
+          </tr>
+          <tr>
+            <td><b>Nervioso</b></td>
+            <td>Somnolencia, confusión, delirium, convulsiones, parálisis, coma</td>
+            <td>Neuropatía, déficit cognitivo, encefalopatía, trastornos psiquiátricos</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Principales toxíndromes</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Toxíndrome</th>
+            <th>Signos</th>
+            <th>Causas y tratamiento</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Colinérgico</b></td>
+            <td>Miosis, sudoración, salivación, broncorrea, bradicardia, vómitos, diarrea</td>
+            <td>Organofosforados y carbamatos. Atropina</td>
+          </tr>
+          <tr>
+            <td><b>Anticolinérgico</b></td>
+            <td>Midriasis, piel seca y roja, fiebre, taquicardia, retención urinaria, delirium</td>
+            <td>Antihistamínicos, atropínicos. Soporte, benzodiacepinas</td>
+          </tr>
+          <tr>
+            <td><b>Simpaticomimético</b></td>
+            <td>Midriasis, sudoración, taquicardia, hipertensión, agitación, fiebre</td>
+            <td>Cocaína, anfetaminas, descongestionantes. Benzodiacepinas, enfriamiento</td>
+          </tr>
+          <tr>
+            <td><b>Opioide</b></td>
+            <td>Miosis, depresión respiratoria, coma</td>
+            <td>Opioides. Naloxona</td>
+          </tr>
+          <tr>
+            <td><b>Sedante-hipnótico</b></td>
+            <td>Somnolencia, hipotonía, hiporreflexia, depresión respiratoria</td>
+            <td>Benzodiacepinas, barbitúricos, alcohol. Soporte</td>
+          </tr>
+          <tr>
+            <td><b>Extrapiramidal</b></td>
+            <td>Rigidez, temblor, distonías</td>
+            <td>Metoclopramida, antipsicóticos. Biperideno</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Diagnóstico</h4>
+      <p><b>Anamnesis:</b> qué sustancia y en qué presentación; cantidad máxima posible; vía de exposición y tiempo transcurrido; circunstancia (accidental o intencional) y dónde estaba guardado el producto; medidas ya realizadas (vómito inducido, líquidos) y síntomas; antecedentes (enfermedades, alergias, medicamentos en casa, episodios previos). Pedir que traigan el envase o una muestra. <b>Examen físico:</b> signos vitales, saturación de oxígeno, temperatura y glucemia capilar; valorar conciencia (Glasgow), pupilas, piel, mucosas, olor del aliento y exploración por sistemas. <b>Paraclínicos:</b> laboratorio (hematología, glucosa, electrolitos, urea, creatinina, función hepática, gases, lactato y anión gap); toxicológicos (niveles de paracetamol, salicilatos, etanol o hierro; drogas de abuso según sospecha, interpretando con cautela); electrocardiograma (fármacos cardiotóxicos, arritmias o dolor torácico); imágenes (radiografía o ecografía según aspiración, cuerpos radiopacos o complicaciones).</p>
+
+      <h4>Manejo inicial</h4>
+      <p>Primero se valora el <b>Triángulo de Evaluación Pediátrica</b> (apariencia, trabajo respiratorio y circulación cutánea) y luego el <b>ABCDE</b>. Se trata al paciente antes que al tóxico.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Paso</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>A. Vía aérea</b></td>
+            <td>Permeabilizar; intubar si hay depresión neurológica o lesión de vía aérea.</td>
+          </tr>
+          <tr>
+            <td><b>B. Respiración</b></td>
+            <td>Oxígeno o ventilación asistida.</td>
+          </tr>
+          <tr>
+            <td><b>C. Circulación</b></td>
+            <td>Acceso venoso; solución fisiológica 20 ml/kg si hay shock; monitorizar arritmias.</td>
+          </tr>
+          <tr>
+            <td><b>D. Neurológico</b></td>
+            <td>Tratar hipoglucemia y convulsiones (benzodiacepinas); naloxona si se sospecha opioide.</td>
+          </tr>
+          <tr>
+            <td><b>E. Exposición</b></td>
+            <td>Retirar ropa, lavar con abundante agua, corregir temperatura.</td>
+          </tr>
+        </tbody>
+      </table>
+         <p><b>Descontaminación:</b></p>
+      <ul>
+        <li><b>Piel:</b> retirar la ropa y lavar con agua y jabón (personal con protección).</li>
+        <li><b>Ojos:</b> irrigar con agua o solución fisiológica al menos 15 a 20 minutos.</li>
+        <li><b>Inhalación:</b> retirar al niño del ambiente y administrar oxígeno.</li>
+        <li><b>Carbón activado:</b> 1 g/kg (máximo 50 g), idealmente en la primera hora y con vía aérea protegida o conciencia conservada.</li>
+        <li><b>No sirve o está contraindicado (PHAILS):</b> plaguicidas, hidrocarburos, ácidos y álcalis, hierro y metales, litio, solventes (en intoxicación grave por plaguicidas puede valorarlo el toxicólogo).</li>
+        <li><b>Lavado gástrico:</b> ya no se usa de rutina.</li>
+        <li><b>No se debe:</b> inducir el vómito, dar leche o «neutralizantes», ni usar jarabe de ipecacuana.</li>
+        <li><b>Monitorización y apoyo:</b> mantener monitorización continua y consultar con toxicología.</li>
+      </ul>
+
+      <h4>Antídotos</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Tóxico</th>
+            <th>Antídoto</th>
+            <th>Dosis y observaciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Paracetamol</b></td>
+            <td><b>N-acetilcisteína</b></td>
+            <td>Con ingesta mayor de 150 mg/kg o nivel sobre la línea de tratamiento del nomograma de Rumack-Matthew (desde las 4 h). Oral: 140 mg/kg y luego 70 mg/kg cada 4 h por 17 dosis. IV: 150 mg/kg en 1 h, 50 mg/kg en 4 h y 100 mg/kg en 16 h (ajustar volumen al peso).</td>
+          </tr>
+          <tr>
+            <td><b>Organofosforados</b></td>
+            <td><b>Atropina</b></td>
+            <td>0,02 a 0,05 mg/kg IV; repetir cada 5 a 10 min, duplicando si es necesario, hasta secar las secreciones bronquiales. Luego mantenimiento. No guiarse solo por las pupilas.</td>
+          </tr>
+          <tr>
+            <td><b>Organofosforados</b></td>
+            <td><b>Pralidoxima</b></td>
+            <td>25 a 50 mg/kg IV lento (máximo 2 g), junto con atropina.</td>
+          </tr>
+          <tr>
+            <td><b>Opioides</b></td>
+            <td><b>Naloxona</b></td>
+            <td>Parcial: 0,01 mg/kg (máx. 0,4 mg). Completa: 0,1 mg/kg (máx. 2 mg). Repetir cada 2 a 3 min; vigilar reaparición de síntomas.</td>
+          </tr>
+          <tr>
+            <td><b>Benzodiacepinas</b></td>
+            <td><b>Flumazenil</b></td>
+            <td>0,01 mg/kg (máx. 0,2 mg); repetir cada minuto hasta 0,05 mg/kg o 1 mg. No es de rutina. Contraindicado con antidepresivos tricíclicos, epilepsia o uso crónico de benzodiacepinas.</td>
+          </tr>
+          <tr>
+            <td><b>Metanol y etilenglicol</b></td>
+            <td><b>Fomepizol (o etanol)</b></td>
+            <td>15 mg/kg de carga, luego 10 mg/kg cada 12 h.</td>
+          </tr>
+          <tr>
+            <td><b>Tricíclicos y bloqueadores de sodio</b></td>
+            <td><b>Bicarbonato de sodio</b></td>
+            <td>1 a 2 mEq/kg IV si el QRS está ensanchado o hay arritmia. También se usa en salicilatos.</td>
+          </tr>
+          <tr>
+            <td><b>Hierro</b></td>
+            <td><b>Deferoxamina</b></td>
+            <td>15 mg/kg/h IV en casos graves.</td>
+          </tr>
+          <tr>
+            <td><b>Plomo, arsénico, mercurio</b></td>
+            <td><b>Quelantes (dimercaprol, EDTA, succímero)</b></td>
+            <td>Según el metal y sus niveles.</td>
+          </tr>
+          <tr>
+            <td><b>Monóxido de carbono</b></td>
+            <td><b>Oxígeno al 100 %</b></td>
+            <td>Mascarilla con reservorio; valorar cámara hiperbárica. La pulsioximetría común puede dar falsos normales.</td>
+          </tr>
+          <tr>
+            <td><b>Rodenticidas anticoagulantes</b></td>
+            <td><b>Vitamina K1</b></td>
+            <td>Según el INR.</td>
+          </tr>
+          <tr>
+            <td><b>Mordedura de serpiente</b></td>
+            <td><b>Suero antiofídico</b></td>
+            <td>Según la gravedad del envenenamiento, no según el peso. Inmovilizar; sin torniquete ni incisiones.</td>
+          </tr>
+        </tbody>
+      </table>
+
+           <h4>Situaciones especiales</h4>
+      <ul>
+        <li><b>Cáusticos:</b> no inducir vómito, no dar carbón ni pasar sonda a ciegas; dejar en ayuno y valorar endoscopia en las primeras 12 a 24 horas.</li>
+        <li><b>Hidrocarburos:</b> el principal riesgo es la neumonitis por aspiración; no inducir vómito, observar y hacer radiografía de tórax.</li>
+        <li><b>Intoxicación alimentaria:</b> lo principal es hidratar; sales de rehidratación oral (no son un antídoto): 10 ml/kg por cada evacuación y 2 a 5 ml/kg por cada vómito, sin superar 150 ml/kg/día; ondansetrón según protocolo ante vómitos persistentes, con precaución si hay riesgo de QT prolongado; vigilar signos de deshidratación y alarma.</li>
+        <li><b>Intoxicación intencional:</b> además del manejo médico, no dejar solo al adolescente y solicitar valoración por salud mental antes del alta.</li>
+      </ul>
+
+      <h4>Prevención</h4>
+      <p>Guardar medicamentos y productos químicos bajo llave, fuera del alcance y de la vista; mantenerlos en su envase original (nunca en botellas de refresco) y preferir envases con cierre de seguridad; dosificar con jeringa o medidor según el peso y no llamar «caramelo» a las medicinas; revisar braseros y calentadores y ventilar los ambientes; educar a padres, cuidadores y adolescentes y tener a mano los teléfonos de emergencia.</p>
+    `
+  },
+  'ped-9': {
+    title: 'Accidentes en pediatría',
+    html: `
+      <h3>ACCIDENTES EN PEDIATRÍA</h3>
+
+      <h4>Generalidades</h4>
+      <p>Un accidente es un suceso eventual que altera el orden regular de las cosas y puede causar lesiones. En niños y adolescentes la mayoría son prevenibles, por lo que en medicina se prefieren los términos <b>lesiones no intencionales</b> o <b>lesiones prevenibles</b>.</p>
+      <ul>
+        <li><b>Según el agente:</b> mecánicos (caídas, golpes, tránsito), térmicos (líquidos calientes, fuego, frío), químicos (contacto, ingestión o inhalación de tóxicos) y eléctricos (cables, enchufes, arco voltaico).</li>
+        <li><b>Según el sitio:</b>
+          <ul>
+            <li><b>Hogar:</b> predomina en menores de 5 años (caídas, quemaduras, intoxicaciones, atragantamiento y ahogamiento).</li>
+            <li><b>Escuela:</b> caídas, choques, heridas con útiles y lesiones deportivas.</li>
+            <li><b>Vía pública:</b> suelen asociarse a mayor gravedad (atropellos, choques y caídas de bicicleta o patines).</li>
+            <li><b>Recreación:</b> ahogamiento, caídas de columpios o toboganes y deportes sin protección.</li>
+          </ul>
+        </li>
+        <li><b>Según la edad:</b> lactante (caídas, asfixia y quemaduras); preescolar (intoxicaciones, quemaduras e inmersión); escolar (caídas y tránsito); adolescente (tránsito y conductas de riesgo).</li>
+      </ul>
+
+      <h4>Evaluación inicial</h4>
+      <p>El <b>Triángulo de Evaluación Pediátrica (TEP)</b> permite reconocer en segundos al niño con compromiso fisiológico grave:</p>
+      <ul>
+        <li><b>Apariencia:</b> tono, interacción, consuelo, mirada y llanto o lenguaje. Refleja oxigenación y perfusión cerebral; su alteración indica disfunción del SNC y suele anteceder a cambios evidentes en la escala de Glasgow.</li>
+        <li><b>Trabajo respiratorio:</b> ruidos anormales, tiraje, aleteo nasal y posición.</li>
+        <li><b>Circulación cutánea:</b> palidez, piel marmórea y cianosis. Evalúa función cardíaca y perfusión periférica.</li>
+      </ul>
+      <p>En el trauma se aplica la secuencia <b>XABCDE</b>:</p>
+      <ul>
+        <li><b>X:</b> control de hemorragia exanguinante.</li>
+        <li><b>A:</b> vía aérea permeable con protección cervical.</li>
+        <li><b>B:</b> ventilación y oxigenación.</li>
+        <li><b>C:</b> circulación y acceso vascular (venoso o intraóseo).</li>
+        <li><b>D:</b> estado neurológico (Glasgow/escala pediátrica y pupilas; indagar tóxicos/fármacos).</li>
+        <li><b>E:</b> exposición completa con prevención activa de la hipotermia.</li>
+      </ul>
+
+      <h4>Quemaduras</h4>
+      <p>Son lesiones por transferencia de energía a los tejidos: físicas (calor, frío, electricidad, radiación), químicas (ácidos y álcalis) o biológicas (picaduras/envenenamientos). En el niño pequeño predominan las escaldaduras por líquidos calientes.</p>
+      <p><b>Fisiopatología local:</b> zona central de coagulación (necrosis irreversible), zona intermedia de estasis (potencialmente recuperable según perfusión e infección) y zona periférica de hiperemia.</p>
+      <p><b>Respuesta sistémica:</b> en quemaduras extensas aumenta la permeabilidad capilar con edema, hipovolemia, riesgo de shock, hipermetabolismo, lesión orgánica y sepsis.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Clasificación (Benaim / Profundidad)</th>
+            <th>Equivalencia / Capas</th>
+            <th>Clínica habitual</th>
+            <th>Evolución / Conducta general</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Tipo A (1.er grado)</b></td>
+            <td>Epidérmica</td>
+            <td>Eritema y dolor, sin ampollas</td>
+            <td>Cura ~7 días; no entra en %SCQ para reanimación</td>
+          </tr>
+          <tr>
+            <td><b>Tipo AB-A (2.º superficial)</b></td>
+            <td>Dérmica superficial (papilar)</td>
+            <td>Ampollas, fondo rojo/húmedo, muy dolorosa</td>
+            <td>Cura ~14–21 días; puede profundizarse si se infecta</td>
+          </tr>
+          <tr>
+            <td><b>Tipo AB-B (2.º profundo)</b></td>
+            <td>Dérmica profunda (reticular)</td>
+            <td>Fondo pálido o moteado, menor sensibilidad</td>
+            <td>Riesgo de secuelas; puede requerir escarectomía/injerto</td>
+          </tr>
+          <tr>
+            <td><b>Tipo B (3.er grado)</b></td>
+            <td>Espesor total o mayor</td>
+            <td>Blanquecina, apergaminada o carbonizada, indolora</td>
+            <td>Escarectomía, injerto o colgajos según profundidad</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><b>Extensión (%SCQ):</b> la gráfica de Lund-Browder es la más precisa por ajustar según edad. La regla de los 9 adaptada al lactante sirve como aproximación rápida (cabeza 18 %, cada brazo 9 %, tronco anterior/posterior 18 % c/u, cada pierna 14 %; regla mnemotécnica orientativa: compensar el menor porcentaje en miembros inferiores respecto al adulto). La palma del paciente (incluyendo dedos) equivale aproximadamente al 1 % SCQ para lesiones pequeñas o irregulares.</p>
+
+      <div class="burn-diagram-wrap" style="margin:14px 0;padding:12px;border:1px solid rgba(148,163,184,0.35);border-radius:12px;background:rgba(15,23,42,0.04);">
+        <svg viewBox="0 0 460 250" width="100%" role="img" aria-label="Diagrama pediátrico de superficie corporal quemada en lactante" style="max-width:520px;display:block;margin:0 auto;font-family:system-ui,sans-serif;">
+          <!-- Vista anterior (lactante) -->
+          <text x="115" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">Anterior (Lactante)</text>
+          <circle cx="115" cy="56" r="24" fill="#fde68a" stroke="#0f172a" stroke-width="2"/>
+          <text x="115" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">18%</text>
+          <rect x="85" y="84" width="60" height="72" rx="10" fill="#fed7aa" stroke="#0f172a" stroke-width="2"/>
+          <text x="115" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">18%</text>
+          <rect x="61" y="88" width="20" height="62" rx="8" fill="#bfdbfe" stroke="#0f172a" stroke-width="2"/>
+          <text x="71" y="123" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">9%</text>
+          <rect x="149" y="88" width="20" height="62" rx="8" fill="#bfdbfe" stroke="#0f172a" stroke-width="2"/>
+          <text x="159" y="123" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">9%</text>
+          <rect x="87" y="160" width="24" height="72" rx="8" fill="#bbf7d0" stroke="#0f172a" stroke-width="2"/>
+          <text x="99" y="200" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">14%</text>
+          <rect x="119" y="160" width="24" height="72" rx="8" fill="#bbf7d0" stroke="#0f172a" stroke-width="2"/>
+          <text x="131" y="200" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">14%</text>
+
+          <!-- Vista posterior (lactante) -->
+          <text x="345" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">Posterior (Lactante)</text>
+          <circle cx="345" cy="56" r="24" fill="#fde68a" stroke="#0f172a" stroke-width="2"/>
+          <text x="345" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">18%</text>
+          <rect x="315" y="84" width="60" height="72" rx="10" fill="#fed7aa" stroke="#0f172a" stroke-width="2"/>
+          <text x="345" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">18%</text>
+          <rect x="291" y="88" width="20" height="62" rx="8" fill="#bfdbfe" stroke="#0f172a" stroke-width="2"/>
+          <text x="301" y="123" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">9%</text>
+          <rect x="379" y="88" width="20" height="62" rx="8" fill="#bfdbfe" stroke="#0f172a" stroke-width="2"/>
+          <text x="389" y="123" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">9%</text>
+          <rect x="317" y="160" width="24" height="72" rx="8" fill="#bbf7d0" stroke="#0f172a" stroke-width="2"/>
+          <text x="329" y="200" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">14%</text>
+          <rect x="349" y="160" width="24" height="72" rx="8" fill="#bbf7d0" stroke="#0f172a" stroke-width="2"/>
+          <text x="361" y="200" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">14%</text>
+        </svg>
+      </div>
+
+      <ul>
+        <li><b>Primeros auxilios:</b> retirar de la fuente, enfriar con agua corriente fresca/templada (evitando hielo directo, pastas, aceites o romper ampollas), retirar prendas/objetos no adheridos y cubrir con apósito limpio evitando hipotermia.</li>
+        <li><b>Reanimación hídrica:</b> se calcula sobre %SCQ de 2.º y 3.er grado (excluyendo eritema simple). La fórmula clásica de Parkland es <b>4 mL × kg × %SCQ</b> de cristaloides balanceados (p. ej., Ringer lactato), con rangos contemporáneos de consenso que pueden ser menores según protocolo y titulación; la mitad se infunde en las primeras 8 h desde el evento y el resto en las siguientes 16 h. En pediatría, el aporte de mantenimiento (p. ej., Holliday-Segar) y el uso de glucosa en lactantes deben individualizarse y titularse según diuresis objetivo (~1 mL/kg/h en &lt;30 kg; ~0,5 mL/kg/h en mayores) y estado hemodinámico para evitar sobrecarga.</li>
+        <li><b>Medidas complementarias:</b> analgesia escalonada, profilaxis antitetánica según antecedente, curas estériles y soporte nutricional temprano. No se indican antibióticos sistémicos profilácticos de rutina.</li>
+        <li><b>Criterios de referencia/ingreso o unidad especializada:</b> extensión moderada/severa (p. ej., ≥10 % SCQ en pediatría según guía), espesor total, zonas especiales (cara, manos, pies, genitales, periné, grandes articulaciones), quemaduras circunferenciales, eléctricas de alto voltaje, químicas, inhalación, comorbilidad o sospecha de maltrato.</li>
+      </ul>
+
+      <h4>Electrocución</h4>
+      <p>Lesión por paso de corriente eléctrica; se clasifica en bajo voltaje (&lt;1.000 V, frecuente en el hogar) o alto voltaje (≥1.000 V).</p>
+      <ul>
+        <li><b>Mecanismos:</b> lesión celular directa, efectos indirectos (tetania muscular, arritmias, paro), calor por resistencia tisular, quemaduras por arco/llama o puntos de entrada/salida y trauma asociado a caída o proyección.</li>
+        <li><b>Manifestaciones:</b> alteraciones del ritmo y conducción, rabdomiólisis con lesión renal aguda, síndrome compartimental, fracturas/luxaciones, lesiones oculares tardías y quemaduras comisurales por mordedura de cable (con riesgo de sangrado tardío de la arteria labial al desprenderse la escara, típicamente entre 1 y 3 semanas). La piel superficial puede subestimar el daño profundo.</li>
+        <li><b>Manejo:</b> cortar la fuente eléctrica antes del contacto directo; aplicar ABC/RCP y monitorización ECG. Solicitar laboratorios dirigidos (electrolitos, función renal, CK, troponina, gases, tira/sedimento urinario para mioglobina) e imágenes según trauma. Hidratación guiada por diuresis (mayor objetivo si hay mioglobinuria). La protección gástrica no es obligatoria en exposiciones leves aisladas; se reserva para pacientes críticos, quemaduras extensas o con factores de riesgo según protocolo.</li>
+      </ul>
+
+      <h4>Traumatismos</h4>
+      <p>Alteraciones estructurales o funcionales por fuerzas externas. En el politraumatismo grave destaca la <b>tríada letal</b> (hipotermia, acidosis metabólica y coagulopatía), que se retroalimenta con el sangrado.</p>
+      <p><b>Manejo:</b> secuencia XABCDE, compresión directa/torniquete si aplica, inmovilización espinal selectiva y control térmico. En shock hemorrágico, priorizar control de sangrado y hemoderivados/protocolo transfusional temprano; limitar el volumen excesivo de cristaloides (p. ej., bolos cautelosos de 10 mL/kg si se emplean, reevaluando respuesta) para no agravar la coagulopatía dilucional. Considerar ácido tranexámico en hemorragia significativa dentro de las primeras 3 horas según protocolo pediátrico. Recordar que la hipotensión es un signo tardío de descompensación en niños.</p>
+
+      <h4>Traumatismo craneoencefálico (TCE)</h4>
+      <p>Alteración de la función cerebral o evidencia de lesión estructural por fuerza mecánica. Es causa relevante de morbimortalidad en mayores de 1 año (con epidemiología variable según región/nivel de desarrollo); caídas predominan en menores y tránsito/deportes en mayores. En lactantes con lesiones incompatibles con el relato, descartar maltrato.</p>
+      <ul>
+        <li><b>Susceptibilidad pediátrica:</b> relación cabeza/cuerpo mayor, musculatura cervical proporcionalmente débil, hueso más maleable y mayor contenido hídrico cerebral.</li>
+        <li><b>Clínica:</b> desde asintomático o cefalea/vómitos hasta alteración de conciencia, convulsiones o focalidad; en lactantes pueden predominar irritabilidad, rechazo de tomas o abombamiento fontanelar.</li>
+        <li><b>Clasificación (Glasgow / pediátrica):</b> leve (13–15), moderado (9–12) y grave (≤8).</li>
+        <li><b>Diagnóstico por imagen:</b> la TC craneal sin contraste es el estudio de elección en urgencias; la radiografía simple de cráneo no se recomienda de rutina. Las reglas tipo PECARN están diseñadas principalmente para TCE leve (GCS 14–15) para discriminar cuándo observar vs. realizar TC según edad (&lt;2 años vs. ≥2 años) y factores de riesgo (p. ej., alteración mental, signos de fractura palpable/base de cráneo, hematoma no frontal en lactante, vómitos repetidos, mecanismo de alta energía).</li>
+        <li><b>Manejo:</b> observación vigilada (p. ej., 4–6 h o más según criterio clínico/regla), analgesia que no comprometa la evaluación (paracetamol; evitar AINE en fase aguda si hay riesgo hemorrágico/sangrado activo), sin anticonvulsivos profilácticos de rutina salvo indicación específica. En TCE grave: asegurar vía aérea, normoventilación/evitar hipoxia e hipotensión, cabecera elevada (~30°), normotermia, terapia hiperosmolar (solución salina hipertónica o manitol según protocolo) ante signos de hipertensión intracraneal y valoración neuroquirúrgica.</li>
+        <li><b>Signos de alarma al alta:</b> vómitos persistentes/en aumento, somnolencia difícil de revertir o irritabilidad marcada, cefalea progresiva, convulsiones, déficit focal, otorrea/rinorrea o cambios conductuales.</li>
+      </ul>
+
+      <h4>Aspiración de cuerpo extraño (OVACE)</h4>
+      <p>Más frecuente entre 1 y 3 años (alimentos duros/redondos, monedas, piezas pequeñas). Sospechar ante inicio súbito de tos, atragantamiento, estridor o sibilancias focales.</p>
+      <ul>
+        <li><b>Obstrucción parcial (tos efectiva):</b> estimular la tos y observar; no realizar golpes ni barridos a ciegas.</li>
+        <li><b>Obstrucción completa:</b>
+          <ul>
+            <li><b>&lt;1 año:</b> 5 palmadas interescapulares alternadas con 5 compresiones torácicas (no compresiones abdominales).</li>
+            <li><b>≥1 año:</b> maniobras de desobstrucción según guías vigentes (compresiones abdominales/torácicas alternadas con palmadas interescapulares según protocolo).</li>
+          </ul>
+        </li>
+        <li><b>Pérdida de conciencia:</b> activar emergencias e iniciar RCP (revisando la cavidad oral solo si el objeto es visible para extraerlo, sin barrido a ciegas).</li>
+        <li><b>Estudios:</b> una radiografía de tórax normal no descarta el diagnóstico; ante sospecha persistente, indicar broncoscopia. Las pilas de botón en esófago constituyen una emergencia absoluta por necrosis licuefactiva rápida.</li>
+      </ul>
+
+      <h4>Lesiones por inmersión</h4>
+      <p>Deterioro respiratorio primario por sumersión o inmersión; causa importante de mortalidad infantil prevenible.</p>
+      <ul>
+        <li><b>Prehospitalario:</b> rescate seguro, apertura de vía aérea y ventilación/RCP inmediata. En esquemas de rescate acuático/asfixia se emplean ventilaciones de rescate iniciales antes de compresiones cuando está indicado; no realizar maniobras abdominales para drenar agua. Proteger columna cervical solo si hay mecanismo compatible (clavado, trauma).</li>
+        <li><b>Urgencias:</b> ABCDE, oxigenoterapia/soporte ventilatorio, corrección de hipoglucemia y alteraciones ácido-base/electrolíticas, recalentamiento controlado (objetivo inicial &gt;35 °C y normotermia progresiva) y tratamiento del shock si coexiste. Evaluar siempre; los pacientes asintomáticos requieren observación hospitalaria/en urgencias (habitualmente varias horas, p. ej., 6–8 h según protocolo) por riesgo de deterioro respiratorio tardío.</li>
+      </ul>
+
+      <h4>Intoxicaciones</h4>
+      <p>Causadas por fármacos, productos de limpieza, pesticidas o gases. Priorizar estabilización ABCDE, identificación precisa del agente (hora, dosis, vía) y consulta temprana con centro toxicológico. No inducir el vómito. El carbón activado y los antídotos específicos se indican solo tras valorar ventana temporal, vía aérea y perfil del tóxico.</p>
+
+      <h4>Prevención</h4>
+      <ul>
+        <li><b>Hogar:</b> cerraduras/seguros en gabinetes de medicamentos y químicos, protectores de enchufes y ventanas, barandas/puertas en escaleras, mangos de ollas hacia adentro.</li>
+        <li><b>Alimentación y atragantamiento:</b> cortar alimentos en trozos seguros, comer sentado y evitar piezas pequeñas en menores.</li>
+        <li><b>Agua:</b> supervisión continua sin distracciones, cercado perimetral con cierre automático, recipientes tapados y chaleco salvavidas homologado.</li>
+        <li><b>Tránsito:</b> sistemas de retención infantil acordes a peso/talla, plaza trasera, casco y educación vial.</li>
+        <li><b>Entorno escolar/deportivo:</b> superficies seguras, equipo de protección y capacitación en primeros auxilios.</li>
+      </ul>
+    `
+  },
+
   'ped-10': {
     title: 'Síndrome diarreico y deshidratación',
     html: `
@@ -2641,6 +3681,392 @@ Object.assign(window.informes, {
       </table>
     `
   },
+  'ped-11': {
+    title: 'Infecciones respiratorias agudas',
+    html: `
+         <p>Las <b>Infecciones Respiratorias Agudas (IRA)</b> son un conjunto de enfermedades infecciosas del tracto respiratorio de inicio súbito, evolución aguda y duración menor a 15 días. En la infancia, entre el <b>70 % y el 80 %</b> de los casos tienen etiología viral, aunque participan bacterias y otros agentes. Constituyen el motivo de consulta pediátrica más frecuente a escala mundial y se clasifican según su localización anatómica (vías respiratorias superiores o inferiores).</p>
+
+      <h4>Epidemiología de las IRA en Venezuela</h4>
+      <p>El análisis epidemiológico nacional se apoya en reportes oficiales (como el sistema de vigilancia <b>EPI-12</b>), estudios de referencia (como los del Instituto Nacional de Higiene Rafael Rangel) y series académicas/científicas. Cuando se citan cifras históricas o estimaciones locales, conviene identificar el boletín o año de corte correspondiente.</p>
+      <ul>
+        <li><b>Morbilidad:</b> se mantienen como el primer motivo de consulta ambulatoria y de notificación obligatoria. En series históricas del sistema EPI-12, las IRA suelen representar una fracción mayoritaria de los eventos notificados (en torno al <b>55–60 %</b> en reportes citados en el documento). Los grupos más afectados son los menores de 5 años —con especial vulnerabilidad en lactantes menores de 1 año— y los adultos mayores. En pediatría, las infecciones de vías altas concentran la gran mayoría de las consultas ambulatorias.</li>
+        <li><b>Distribución geográfica:</b> el mayor volumen absoluto suele concentrarse en entidades con mayor densidad poblacional y factores ambientales asociados (hacinamiento, cambios bruscos de temperatura, contaminación), como Zulia, Miranda, Carabobo, Aragua y Distrito Capital.</li>
+        <li><b>Mortalidad:</b> aunque las infecciones altas suelen ser autolimitadas, las infecciones respiratorias bajas (especialmente neumonía y bronconeumonía) figuran entre las principales causas infecciosas de mortalidad. Entre los factores agravantes descritos en el entorno local destacan la desnutrición/malnutrición, la exposición a humo (tabaco o biomasa/leña) y las limitaciones operativas de oxígeno o antimicrobianos en centros periféricos.</li>
+        <li><b>Incidencia y etiología:</b> por su carácter agudo, se prioriza la incidencia sobre la prevalencia. En lactantes con bronquiolitis, el <b>virus sincitial respiratorio (VSR)</b> es el patógeno aislado con mayor frecuencia, acompañado por influenza, parainfluenza y adenovirus; en neumonía bacteriana típica destaca <i>Streptococcus pneumoniae</i>.</li>
+      </ul>
+
+      <h4>Infecciones de las vías respiratorias superiores (IVRS)</h4>
+      <p>Afectan las estructuras por encima de la laringe (delimitación anatómica habitual a nivel de las cuerdas vocales).</p>
+      <ul>
+        <li><b>Resfriado común (rinofaringitis aguda):</b> inflamación difusa de mucosas nasales y faríngeas, predominio viral (rinovirus como agente más frecuente; también coronavirus, influenza, parainfluenza y adenovirus). Cursa con rinorrea (que puede volverse mucopurulenta sin implicar necesariamente sobreinfección bacteriana), congestión, estornudos, tos irritativa y fiebre variable. Manejo sintomático (hidratación, lavado nasal con solución fisiológica, antipiréticos); no requiere antibióticos.</li>
+        <li><b>Otitis media aguda (OMA):</b> exudado en oído medio con signos agudos de inflamación local, a menudo tras un cuadro viral con disfunción de la trompa de Eustaquio. Patógenos bacterianos frecuentes: <i>Streptococcus pneumoniae</i>, <i>Haemophilus influenzae</i> (no tipificable) y <i>Moraxella catarrhalis</i>. Clínica: otalgia (irritabilidad/llanto o llevarse la mano al oído en lactantes), fiebre y posible otorrea si hay perforación. Diagnóstico con otoscopia.</li>
+        <li><b>Faringitis, faringoamigdalitis y amigdalitis:</b> diferencian el compromiso mucoso faríngeo, amigdalino o ambos. La mayoría son virales (adenovirus, enterovirus, Epstein-Barr); entre las bacterianas, <i>Streptococcus pyogenes</i> (EBHGA) es el patógeno clave a descartar según edad y criterios clínicos.</li>
+      </ul>
+
+      <h4>Infecciones de las vías respiratorias inferiores (IVRI)</h4>
+      <p>Comprometen las vías aéreas por debajo de las cuerdas vocales y el parénquima pulmonar.</p>
+      <ul>
+        <li><b>Vía aérea superior-central (estridor inspiratorio):</b>
+          <ul>
+            <li><b>Epiglotitis aguda (supraglotitis):</b> emergencia bacteriana de progresión rápida con riesgo de obstrucción total. Históricamente ligada a <i>Haemophilus influenzae</i> tipo b (reducida con vacunación); también estreptococos o <i>S. aureus</i>. Clínica clásica: disnea, disfagia, disfonía y sialorrea (<b>«4 D»</b>), posición en trípode. Evitar manipular la faringe sin equipo inmediato de vía aérea.</li>
+            <li><b>Laringitis aguda / laringotraqueobronquitis (crup viral):</b> obstrucción subglótica, predominantemente por virus parainfluenza. Tos perruna/metálica, estridor inspiratorio y disfonía, a menudo de predominio nocturno.</li>
+            <li><b>Traqueítis bacteriana:</b> infección invasiva con exudado purulento traqueal (frecuente <i>S. aureus</i> o <i>S. pneumoniae</i>), con curso tóxico y respuesta limitada a medidas de crup simple.</li>
+          </ul>
+        </li>
+        <li><b>Vía aérea conductora inferior:</b>
+          <ul>
+            <li><b>Bronquitis aguda:</b> inflamación autolimitada de bronquios mayores (predominio viral; solapamiento clínico con hiperreactividad/asma).</li>
+            <li><b>Bronquiolitis aguda:</b> primer episodio de sibilancias en menores de 2 años tras pródromo catarral, con predominio de VSR. Taquipnea, sibilancias, crepitantes, tiraje y riesgo de apneas en lactantes pequeños.</li>
+          </ul>
+        </li>
+        <li><b>Parénquima pulmonar:</b>
+          <ul>
+            <li><b>Neumonía adquirida en la comunidad (NAC):</b> infección alveolar/intersticial extrahospitalaria cuya orientación terapéutica depende de edad, gravedad y hallazgos clínico-radiológicos.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h4>Principales agentes patógenos</h4>
+      <ul>
+        <li><b><i>Streptococcus pneumoniae</i>:</b> patógeno bacteriano principal en NAC típica, OMA y sinusitis aguda.</li>
+        <li><b><i>Haemophilus influenzae</i>:</b> cepas encapsuladas tipo b (Hib, reducidas por inmunización) asociadas a cuadros invasivos; cepas no tipificables (NTHi) frecuentes en OMA y sinusitis.</li>
+        <li><b><i>Staphylococcus aureus</i>:</b> menos común en consulta ambulatoria, pero relevante en formas graves/necrotizantes, neumatoceles o empiema (p. ej., post-influenza).</li>
+        <li><b>Otros:</b> <i>Streptococcus pyogenes</i> (faringoamigdalitis), <i>Moraxella catarrhalis</i> y atípicos (<i>Mycoplasma pneumoniae</i>, <i>Chlamydophila pneumoniae</i>). Virus: VSR, rinovirus, adenovirus, influenza A/B y parainfluenza.</li>
+      </ul>
+
+      <h4>Frecuencia según grupo etario</h4>
+      <ul>
+        <li><b>Neonatos (0–28 días):</b> cuadros aislados menos habituales; suelen integrarse en sepsis neonatal por transmisión vertical (<i>Streptococcus agalactiae</i>, bacilos gramnegativos entéricos como <i>E. coli</i> o <i>Klebsiella</i>, <i>Listeria</i>; virus como VHS o CMV son menos frecuentes).</li>
+        <li><b>Lactantes menores (1–3 meses):</b> transición entre patógenos perinatales y comunitarios; considerar neumonía afebril del lactante (<i>Chlamydia trachomatis</i>, <i>Ureaplasma urealyticum</i>), <i>Bordetella pertussis</i> y ascenso de VSR/rinovirus.</li>
+        <li><b>Lactantes mayores y preescolares (4 meses–4 años):</b> mayor carga de morbilidad; predominio viral (VSR, parainfluenza, influenza, adenovirus, rinovirus, metapneumovirus) y sobreinfecciones/NAC por neumococo, NTHi o <i>S. aureus</i>.</li>
+        <li><b>Escolares y adolescentes (5–14 años):</b> menor frecuencia relativa de bronquiolitis; mayor peso de atípicos (<i>Mycoplasma pneumoniae</i>, <i>Chlamydophila pneumoniae</i>) en NAC y <i>S. pyogenes</i> en faringoamigdalitis.</li>
+      </ul>
+
+      <h4>Signos clínicos y de peligro general</h4>
+      <ul>
+        <li><b>Frecuencia respiratoria (FR):</b> parámetro sensible de compromiso pulmonar; debe contarse en reposo durante un minuto completo. Cortes orientativos de taquipnea (OMS/AIEPI): <b>≥60 rpm</b> en &lt;2 meses, <b>≥50 rpm</b> en 2–11 meses y <b>≥40 rpm</b> en 12–59 meses.</li>
+        <li><b>Tiraje subcostal:</b> retracción de la pared torácica inferior en inspiración; traduce mayor trabajo respiratorio y orienta a afectación de vía baja.</li>
+        <li><b>Tos:</b> orienta por su timbre (seca/irritativa en vía alta; perruna/metálica en crup; productiva o en accesos/paroxística en bronquitis, neumonía o tos ferina).</li>
+        <li><b>Dificultad respiratoria:</b> graduar según músculos accesorios y signos de fatiga (aleteo nasal, tirajes múltiples, quejido espiratorio, disociación toraco-abdominal).</li>
+        <li><b>Estridor vs. sibilancias:</b> el estridor es típicamente inspiratorio (vía extratorácica/superior); las sibilancias son agudas y predominantemente espiratorias (bronquiolos/vía intratorácica).</li>
+        <li><b>Signos de peligro y comorbilidad:</b> rechazo al alimento o incapacidad para beber/lactar (riesgo de deshidratación y agotamiento), letargia/somnolencia o dificultad para despertar, convulsiones, cianosis y desnutrición grave (factor mayor de mortalidad por menor reserva muscular e inmunidad). <b>Nota sobre fiebre:</b> la temperatura elevada de inicio brusco puede acompañar a cuadros bacterianos, pero la fiebre no distingue por sí sola entre etiología viral y bacteriana.</li>
+      </ul>
+
+      <h4>Clasificación según edad y gravedad (enfoque AIEPI/OMS)</h4>
+      <ul>
+        <li><b>Menores de 2 meses:</b> no se divide la neumonía en leve/grave; cualquier compromiso relevante se trata como <b>enfermedad muy grave / neumonía grave</b> (FR ≥60 rpm, tiraje subcostal marcado o signos de peligro), con derivación/hospitalización urgente. Si solo hay síntomas altos sin taquipnea ni signos de peligro, corresponde <b>no es neumonía</b> (manejo ambulatorio y educación).</li>
+        <li><b>2 meses a 4 años (hasta 59 meses):</b>
+          <ul>
+            <li><b>Enfermedad muy grave:</b> signos generales de peligro, cianosis central o estridor en reposo → estabilización y traslado/UCI.</li>
+            <li><b>Neumonía grave:</b> tiraje subcostal (con o sin taquipnea) → hospitalización y terapia parenteral.</li>
+            <li><b>Neumonía (no grave):</b> taquipnea para la edad sin tiraje ni signos de peligro → manejo ambulatorio con control en 48–72 h.</li>
+            <li><b>No es neumonía:</b> sin taquipnea, sin tiraje ni signos de peligro → manejo sintomático.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h4>Tratamiento según clasificación</h4>
+      <ul>
+        <li><b>Manejo sintomático ambulatorio (no es neumonía):</b> lactancia materna/hidratación, aseo nasal con solución fisiológica al 0,9 %, antipiréticos si hay malestar o fiebre (paracetamol/acetaminofén). Evitar antibióticos y no usar antitusígenos, antihistamínicos ni descongestionantes sistémicos en menores de 4 años por falta de beneficio y riesgo de toxicidad.</li>
+        <li><b>Antibioticoterapia ambulatoria (neumonía no grave, 2 meses–4 años):</b> amoxicilina oral en dosis altas por 3–5 días según protocolo; macrólidos (p. ej., azitromicina/claritromicina) como alternativa por alergia o sospecha de atípicos según contexto. Reevaluación obligatoria a las 48–72 h.</li>
+        <li><b>Referencia / estabilización prehospitalaria:</b> dosis inicial de antibiótico parenteral si aplica por protocolo antes del traslado (p. ej., ampicilina o ceftriaxona), oxígeno suplementario, control térmico y permeabilidad de vía aérea.</li>
+        <li><b>Manejo hospitalario:</b> posición semifowler (≈30°), monitorización continua (SatO₂, FR, FC), oxigenoterapia titulada (objetivo habitual SatO₂ ≥92 % salvo metas específicas), soporte hídrico cauteloso (evitando sobrecarga/edema pulmonar; NPO si hay distrés severo o riesgo de aspiración) y antibióticos IV empíricos según edad y cobertura sospechada (p. ej., ampicilina + aminoglucósido/gentamicina en &lt;2 meses; ampicilina/penicilina o ceftriaxona en ≥2 meses según vacunación/resistencia; cobertura anti-<i>S. aureus</i> como oxacilina o vancomicina si hay necrosis o empiema).</li>
+      </ul>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Medicamento</th>
+            <th>Vía</th>
+            <th>Indicación</th>
+            <th>Dosis pediátrica de referencia</th>
+            <th>Frecuencia / Duración</th>
+            <th>Observaciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Paracetamol / Acetaminofén</b></td>
+            <td>VO / Rectal</td>
+            <td>Fiebre o malestar</td>
+            <td>10–15 mg/kg/dosis</td>
+            <td>Cada 6 h (PRN)</td>
+            <td>Respetar dosis máxima diaria según peso/edad</td>
+          </tr>
+          <tr>
+            <td><b>Amoxicilina</b></td>
+            <td>VO</td>
+            <td>Neumonía no grave (2 m–4 a)</td>
+            <td>80–90 mg/kg/día</td>
+            <td>Dividida c/8–12 h (3–5 días)</td>
+            <td>Control obligatorio a las 48–72 h</td>
+          </tr>
+          <tr>
+            <td><b>Azitromicina</b></td>
+            <td>VO</td>
+            <td>Alternativa macrólida</td>
+            <td>Día 1: 10 mg/kg; Días 2–5: 5 mg/kg/día</td>
+            <td>1 vez/día (5 días)</td>
+            <td>Verificar QT/interacciones</td>
+          </tr>
+          <tr>
+            <td><b>Claritromicina</b></td>
+            <td>VO</td>
+            <td>Alternativa macrólida</td>
+            <td>~15 mg/kg/día</td>
+            <td>Dividida c/12 h (5–10 días)</td>
+            <td>Ajustar según presentación/guía</td>
+          </tr>
+          <tr>
+            <td><b>Ampicilina (pre-traslado)</b></td>
+            <td>IM / IV</td>
+            <td>Dosis inicial antes de referencia</td>
+            <td>50 mg/kg</td>
+            <td>Dosis única previa al traslado</td>
+            <td>No retrasar reanimación ni traslado</td>
+          </tr>
+          <tr>
+            <td><b>Ceftriaxona (pre-traslado)</b></td>
+            <td>IM / IV</td>
+            <td>Dosis inicial antes de referencia</td>
+            <td>50–80 mg/kg</td>
+            <td>Dosis única previa al traslado</td>
+            <td>No mezclar con soluciones con calcio</td>
+          </tr>
+          <tr>
+            <td><b>Ampicilina (&lt;2 meses)</b></td>
+            <td>IV</td>
+            <td>Empírico hospitalario</td>
+            <td>100–200 mg/kg/día</td>
+            <td>Dividida según edad/protocolo</td>
+            <td>Asociar aminoglucósido</td>
+          </tr>
+          <tr>
+            <td><b>Amikacina</b></td>
+            <td>IV</td>
+            <td>Cobertura gramnegativa (&lt;2 m)</td>
+            <td>15 mg/kg/día</td>
+            <td>Según protocolo/función renal</td>
+            <td>Vigilar función renal y ototoxicidad</td>
+          </tr>
+          <tr>
+            <td><b>Gentamicina</b></td>
+            <td>IV</td>
+            <td>Alternativa (&lt;2 meses)</td>
+            <td>~5–7,5 mg/kg/día (según edad)</td>
+            <td>Según protocolo local</td>
+            <td>Ajustar en prematuridad/falla renal</td>
+          </tr>
+          <tr>
+            <td><b>Ampicilina (≥2 meses)</b></td>
+            <td>IV</td>
+            <td>Neumonía grave (vacunación al día)</td>
+            <td>150–200 mg/kg/día</td>
+            <td>Cada 6 h</td>
+            <td>Rotar a VO al mejorar y tolerar</td>
+          </tr>
+          <tr>
+            <td><b>Penicilina cristalina</b></td>
+            <td>IV</td>
+            <td>Neumonía grave (esquema al día)</td>
+            <td>200 000 UI/kg/día</td>
+            <td>Cada 4–6 h</td>
+            <td>Descartar alergia a betalactámicos</td>
+          </tr>
+          <tr>
+            <td><b>Ceftriaxona (hospitalaria)</b></td>
+            <td>IV</td>
+            <td>Neumonía grave (no vacunado / resistencia)</td>
+            <td>50–80 mg/kg/día</td>
+            <td>Cada 12–24 h</td>
+            <td>Valorar cobertura adicional si hay empiema</td>
+          </tr>
+          <tr>
+            <td><b>Oxacilina</b></td>
+            <td>IV</td>
+            <td>Sospecha <i>S. aureus</i> (no MRSA)</td>
+            <td>200 mg/kg/día</td>
+            <td>Dividida c/6 h</td>
+            <td>Valorar vancomicina si hay MRSA</td>
+          </tr>
+          <tr>
+            <td><b>Vancomicina</b></td>
+            <td>IV</td>
+            <td>Sospecha <i>S. aureus</i> resistente / grave</td>
+            <td>40–60 mg/kg/día</td>
+            <td>Dividida c/6–8 h</td>
+            <td>Guiar por niveles/AUC y función renal</td>
+          </tr>
+        </tbody>
+      </table>
+    `
+  },
+  'ped-12': {
+    title: 'Enfermedades eruptivas de la infancia',
+    html: `
+      <p>Las <b>enfermedades eruptivas de la infancia</b> (o exantemáticas de la infancia) son un grupo de procesos infecciosos —en su mayoría virales, aunque también bacterianos o mediados por toxinas— que cursan con exantema (erupción cutánea), con frecuencia acompañado de fiebre, compromiso mucoso o síntomas sistémicos. Históricamente se ordenaron de forma numérica (de la 1.ª a la 6.ª enfermedad), pero hoy su abordaje prioriza la etiología, la morfología lesional y el estado vacunal.</p>
+      <p>Las entidades se clasifican en virales clásicas y exantemáticas (sarampión, rubéola, varicela, exantema súbito, eritema infeccioso y mononucleosis infecciosa) y bacteriana mediada por toxinas (fiebre escarlatina).</p>
+
+      <h4>Epidemiología en Venezuela</h4>
+      <p>A nivel nacional, la vigilancia de enfermedades inmunoprevenibles y febriles eruptivas depende del Ministerio del Poder Popular para la Salud (MPPS, fichas y boletines EPI-12) y de la coordinación regional con la OPS/OMS. En el caso del sarampión, Venezuela perdió su estatus de eliminación tras el brote iniciado en 2017, restableció transmisión endémica en 2018, la interrumpió en agosto de 2019 (SE 33, tras 7 054 casos confirmados y 80 defunciones acumuladas en la serie reportada) y obtuvo la reverificación de eliminación en 2023. Para rubéola y síndrome de rubéola congénita, la circulación autóctona se mantiene bajo vigilancia estricta de casos febriles eruptivos.</p>
+
+      <h4>Agentes etiológicos y patogenia</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Enfermedad</th>
+            <th>Agente etiológico</th>
+            <th>Mecanismo patogénico principal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Sarampión</b></td>
+            <td>Virus del sarampión (<i>Morbillivirus</i>, ARN)</td>
+            <td>Entrada respiratoria, replicación linfoide, viremia primaria y secundaria, inmunosupresión transitoria y vasculitis o daño epitelial.</td>
+          </tr>
+          <tr>
+            <td><b>Rubéola</b></td>
+            <td>Virus de la rubéola (<i>Rubivirus</i>, ARN)</td>
+            <td>Replica en nasofaringe y ganglios regionales; viremia con vasculitis leve y riesgo transplacentario en gestantes.</td>
+          </tr>
+          <tr>
+            <td><b>Varicela</b></td>
+            <td>Virus varicela-zóster (VVZ, herpesvirus ADN)</td>
+            <td>Inoculación respiratoria o conjuntival, viremia con tropismo cutáneo (balonización y vesiculación intraepidérmica) y latencia ganglionar.</td>
+          </tr>
+          <tr>
+            <td><b>Exantema súbito</b></td>
+            <td>Herpesvirus humano 6 (HHV-6; menos HHV-7)</td>
+            <td>Transmisión respiratoria o salival en lactantes; viremia febril que aclara al aparecer el exantema por respuesta inmune.</td>
+          </tr>
+          <tr>
+            <td><b>Eritema infeccioso</b></td>
+            <td>Parvovirus B19 (ADN)</td>
+            <td>Tropismo por precursores eritroides medulares; fase exantemática mediada por complejos inmunes (riesgo de aplasia o hidrops fetal).</td>
+          </tr>
+          <tr>
+            <td><b>Fiebre escarlatina</b></td>
+            <td><i>Streptococcus pyogenes</i> (exotoxinas pirógenas/eritrogénicas)</td>
+            <td>Faringoamigdalitis o infección cutánea con liberación de toxinas que causan eritema difuso y descamación.</td>
+          </tr>
+          <tr>
+            <td><b>Mononucleosis</b></td>
+            <td>Virus de Epstein-Barr (VEB, HHV-4)</td>
+            <td>Infección de epitelio faríngeo y linfocitos B; intensa respuesta de linfocitos T citotóxicos (exantema favorecido por aminopenicilinas).</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Manifestaciones clínicas compartidas</h4>
+      <p>La fiebre, el malestar general y algún grado de exantema cutáneo aparecen en casi todas estas entidades, por lo que no sirven por sí solos para diferenciarlas. Asimismo, las adenopatías cervicales y la odinofagia o faringitis son frecuentes en rubéola, escarlatina y mononucleosis, mientras que las sobreinfecciones bacterianas secundarias o el compromiso neurológico son complicaciones transversales que hay que vigilar.</p>
+
+      <h4>Sarampión</h4>
+      <ul>
+        <li><b>Síntomas y evolución:</b> pródromo de 3–5 días con fiebre alta (39–40 °C), tos seca, coriza, conjuntivitis con fotofobia y <b>manchas de Koplik</b> en mucosa yugal. El exantema es maculopapular eritematoso, morbiliforme (confluente), de inicio retroauricular o frontal con progresión cefalocaudal; dura ~5–6 días y deja descamación fina pardusca. Puede complicarse con otitis media, neumonía, laringotraqueobronquitis, diarrea, encefalitis o panencefalitis esclerosante subaguda.</li>
+        <li><b>Diagnóstico:</b> sospecha clínico-epidemiológica ante fiebre, exantema maculopapular y al menos una de las <b>«3 C»</b> (tos, coriza, conjuntivitis) con vacunación incompleta o nexo. Confirmación por IgM específica en suero (idealmente entre los días 4 y 28 del exantema) y RT-PCR o aislamiento viral en hisopado faríngeo/nasofaríngeo u orina; el hemograma suele mostrar leucopenia con linfopenia.</li>
+      </ul>
+
+      <h4>Rubéola</h4>
+      <ul>
+        <li><b>Síntomas y evolución:</b> pródromo leve o ausente en niños (con posibles artralgias en mayores). Exantema maculopapular rosado, más tenue y menos confluente que el del sarampión, con diseminación cefalocaudal rápida que aclara en ~3 días. Destacan las adenopatías dolorosas retroauriculares, cervicales posteriores y suboccipitales, y a veces <b>manchas de Forchheimer</b> en paladar blando.</li>
+        <li><b>Diagnóstico:</b> difícil de precisar solo por la clínica, por lo que pesa el estado vacunal y el contexto gestacional. Se confirma con IgM anti-rubéola (o seroconversión/aumento de IgG en muestras pareadas) y RT-PCR en exudado nasofaríngeo u orina.</li>
+      </ul>
+
+      <h4>Varicela</h4>
+      <ul>
+        <li><b>Síntomas y evolución:</b> fiebre moderada, malestar y cefalea, a veces simultáneos al brote. Exantema muy pruriginoso de distribución centrípeta (tronco, cuero cabelludo y mucosas) con polimorfismo lesional en distintos estadios simultáneos (mácula, pápula, vesícula en <b>«gota de rocío sobre pétalo de rosa»</b>, pústula y costra). Entre sus complicaciones figuran sobreinfección cutánea, ataxia cerebelosa, neumonía, encefalitis y síndrome de Reye si se usa aspirina.</li>
+        <li><b>Diagnóstico:</b> habitualmente clínico en cuadros típicos. En casos atípicos, graves o inmunocomprometidos se indica PCR de líquido vesicular o raspado de base de lesión.</li>
+      </ul>
+
+      <h4>Exantema súbito (roséola infantil / 6.ª enfermedad)</h4>
+      <ul>
+        <li><b>Síntomas y evolución:</b> en lactantes de 6–24 meses produce fiebre alta súbita (39–40,5 °C) de 3–5 días con buen estado general relativo (riesgo de convulsión febril) y ocasionales <b>manchas de Nagayama</b>. Al ceder bruscamente la fiebre aparece un exantema rosado, maculopapular o morbiliforme, no pruriginoso, en tronco, de duración fugaz (1–2 días).</li>
+        <li><b>Diagnóstico:</b> orientado por la secuencia clínica de fiebre alta seguida de exantema al defervescer. Los estudios de laboratorio no suelen ser necesarios; puede verse leucopenia con linfocitosis relativa, reservando PCR o serología de HHV-6 para inmunocomprometidos o cuadros atípicos.</li>
+      </ul>
+
+      <h4>Eritema infeccioso (megaloeritema / 5.ª enfermedad)</h4>
+      <ul>
+        <li><b>Síntomas y evolución:</b> comienza con eritema malar intenso (<b>«mejillas abofeteadas»</b>) y palidez peribucal, seguido 1–4 días después por un exantema maculopapular con aclaramiento central en patrón reticular o en encaje en tronco y extremidades. Puede reaparecer de forma transitoria ante calor, sol, ejercicio o estrés, y en mayores asociar artralgias.</li>
+        <li><b>Diagnóstico:</b> principalmente clínico por el patrón facial y reticular. En gestantes, crisis aplásica o anemia crónica se solicitan IgM e IgG anti-parvovirus B19, PCR viral en sangre y hemograma (buscando reticulocitopenia).</li>
+      </ul>
+
+      <h4>Fiebre escarlatina (escarlatina estreptocócica)</h4>
+      <ul>
+        <li><b>Síntomas y evolución:</b> fiebre alta, odinofagia o faringoamigdalitis, cefalea, vómitos y adenopatías cervicales anteriores sin tos ni coriza prominentes. El exantema es micropapular difuso y áspero (<b>«papel de lija»</b>), con <b>líneas de Pastia</b> en pliegues, <b>triángulo de Filatov</b>, <b>lengua aframbuesada</b> y descamación laminar tardía en yemas, palmas y plantas.</li>
+        <li><b>Diagnóstico:</b> prueba rápida de antígeno estreptocócico (RADT) o cultivo faríngeo para confirmar <i>S. pyogenes</i> (cultivo si RADT es negativa en niños). El hemograma y los reactantes (leucocitosis con neutrofilia, PCR/VSG) son de apoyo y no sustituyen la prueba microbiológica.</li>
+      </ul>
+
+      <h4>Mononucleosis infecciosa</h4>
+      <ul>
+        <li><b>Síntomas y evolución:</b> fiebre prolongada, faringitis exudativa, adenopatías (sobre todo cervicales posteriores) y fatiga intensa, junto con edema palpebral, petequias palatinas y hepatoesplenomegalia (riesgo de rotura esplénica ante trauma). El exantema es variable y se desencadena con frecuencia tras amoxicilina o ampicilina.</li>
+        <li><b>Diagnóstico:</b> hemograma con linfocitosis y más de 10 % de linfocitos atípicos, con elevación leve de transaminasas. En pediatría, los anticuerpos heterófilos tienen baja sensibilidad en menores de 4 años, por lo que se prefiere el perfil VEB (VCA IgM e IgG positivas con EBNA negativa en infección aguda).</li>
+      </ul>
+
+      <h4>Hallazgos paraclínicos diagnósticos</h4>
+      <p>De forma transversal, la confirmación microbiológica o serológica se reserva para vigilancia epidemiológica obligatoria (sarampión y rubéola), cuadros atípicos, pacientes inmunocomprometidos, embarazadas expuestas o sospecha de complicaciones. El hemograma orienta hacia patrón viral (leucopenia/linfocitosis o linfocitos atípicos) o bacteriano (leucocitosis con neutrofilia), mientras que los frotis, cultivos y pruebas moleculares permiten aislar el agente causal cuando la clínica no es concluyente.</p>
+
+      <h4>Diagnósticos diferenciales (entre EEI y con otras erupciones)</h4>
+      <p>Entre las propias EEI, distinguir sarampión de rubéola exige valorar la intensidad del pródromo catarral y la fiebre; frente a escarlatina, la textura rugosa y el foco faríngeo estreptocócico ayudan a separarla; frente a exantema súbito, la defervescencia al aparecer el brote es clave.</p>
+      <p>Frente a otras enfermedades eruptivas, deben considerarse enterovirus (incluida enfermedad mano-pie-boca), arbovirosis endémicas en Venezuela (dengue, chikungunya, Zika), exantemas medicamentosos (farmacodermias), urticaria, enfermedad de Kawasaki (fiebre prolongada, conjuntivitis no exudativa, cambios labiales o linguales, exantema polimorfo), síndrome de shock tóxico y, de forma prioritaria por urgencia vital, meningococemia o sepsis ante petequias o púrpura que no blanquean a la vitropresión.</p>
+
+      <h4>Tratamiento: general y específico</h4>
+      <p><b>Tratamiento general:</b> hidratación adecuada y control sintomático de la fiebre (paracetamol/acetaminofén en rangos pediátricos; evitar salicilatos en niños por riesgo de síndrome de Reye). Higiene cutánea, aislamiento respiratorio o de contacto según el agente y notificación obligatoria ante sospecha de sarampión o rubéola.</p>
+      <p><b>Tratamiento específico (por entidad):</b></p>
+      <ul>
+        <li><b>Sarampión:</b> soporte y vitamina A oral (ver tabla). Tratar sobreinfecciones bacterianas según foco.</li>
+        <li><b>Rubéola y exantema súbito:</b> manejo sintomático y de soporte; sin antiviral de rutina.</li>
+        <li><b>Eritema infeccioso:</b> soporte en inmunocompetentes; transfusión o inmunoglobulina intravenosa solo en crisis aplásica o anemia persistente.</li>
+        <li><b>Varicela:</b> cuidados locales y control del prurito; si está indicado antiviral en grupos de riesgo o formas graves, aciclovir oral o IV (ver tabla).</li>
+        <li><b>Fiebre escarlatina:</b> primera línea amoxicilina oral o penicilina V oral; alternativa IM penicilina benzatínica; en alergia a penicilina, cefalexina (sin anafilaxia), azitromicina o claritromicina (ver tabla).</li>
+        <li><b>Mononucleosis infecciosa:</b> reposo, analgesia y evitar amoxicilina/ampicilina; corticoides sistémicos solo si hay obstrucción aérea o citopenias graves.</li>
+      </ul>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Entidad</th>
+            <th>Fármaco / Esquema de referencia</th>
+            <th>Vía y pauta orientativa</th>
+            <th>Duración / Precaución</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Sarampión</b></td>
+            <td>Vitamina A</td>
+            <td>VO: 50 000 UI (&lt;6 m), 100 000 UI (6–11 m), 200 000 UI (≥12 m)</td>
+            <td>1 vez/día × 2 días; evitar toxicidad</td>
+          </tr>
+          <tr>
+            <td><b>Varicela</b></td>
+            <td>Aciclovir</td>
+            <td>VO 20 mg/kg c/6 h (máx. 800 mg) o IV 10 mg/kg c/8 h</td>
+            <td>5–7 d VO (indicada); 7–10 d IV (inmunocomprometidos)</td>
+          </tr>
+          <tr>
+            <td><b>Escarlatina</b></td>
+            <td>Amoxicilina / Penicilina V</td>
+            <td>VO: amoxicilina 50 mg/kg/día (1–2 tomas)</td>
+            <td>10 días (erradicación estreptocócica)</td>
+          </tr>
+          <tr>
+            <td><b>Escarlatina (alergia)</b></td>
+            <td>Azitromicina / Claritromicina</td>
+            <td>VO según esquema de guía (o cefalexina si no anafilaxia)</td>
+            <td>5 d azitromicina; 10 d claritromicina/cefalexina</td>
+          </tr>
+          <tr>
+            <td><b>Mononucleosis</b></td>
+            <td>Corticosteroides (solo si complicación)</td>
+            <td>Reservados a obstrucción aérea o citopenias graves</td>
+            <td>No de rutina; evitar aminopenicilinas</td>
+          </tr>
+        </tbody>
+      </table>
+    `
+  },
+
   'ped-13': {
     title: 'Difteria, tétanos, poliomielitis, tos ferina y parotiditis',
     html: `
@@ -2843,5 +4269,187 @@ Object.assign(window.informes, {
       <p>La principal medida de prevención es la vacunación sistemática con la vacuna triple viral (SRP: sarampión, rubéola y parotiditis), que en el esquema infantil suele aplicarse en dos dosis (generalmente a los 12 meses y un refuerzo entre los 4 y 6 años). De forma complementaria, ante un caso sospechoso o confirmado se indica el aislamiento por gotículas hasta 5 días después del inicio de la inflamación parotídea, evitar compartir utensilios o bebidas, y mantener medidas básicas de higiene como el lavado frecuente de manos y cubrirse al toser o estornudar.</p>
     `
   },
+  'dlc-holliday-segar': {
+    title: 'Fórmula de Holliday-Segar',
+    html: `
+      <h3>FÓRMULA DE HOLLIDAY-SEGAR (4-2-1 / 100-50-20)</h3>
+      <ul>
+        <li><b>Definición:</b> ecuación empírica usada en pediatría para estimar los requerimientos basales de líquidos de mantenimiento de un paciente a partir de su peso corporal (regla 4-2-1 por hora o 100-50-20 por día).</li>
+        <li><b>Fundamento y función:</b> cálculo estándar que aproxima las pérdidas basales de agua (orina, heces y pérdidas insensibles por piel y respiración) en condiciones metabólicas habituales; sirve como punto de partida para planificar hidratación basal (oral o intravenosa) evitando tanto la deshidratación como la sobrecarga hídrica.</li>
+        <li><b>Cálculo por tramos (24 h):</b> 100 mL/kg/día para los primeros 10 kg, sumar 50 mL/kg/día por los siguientes 10 kg (11 a 20 kg) y sumar 20 mL/kg/día por cada kilogramo adicional por encima de 20 kg.</li>
+        <li><b>Equivalencia horaria rápida:</b> 4 mL/kg/h para los primeros 10 kg, 2 mL/kg/h para los siguientes 10 kg y 1 mL/kg/h por cada kg extra.</li>
+        <li><b>Ejemplo práctico:</b> un niño de 15 kg requiere (10 × 100) + (5 × 50) = 1 250 mL/día (unos 52 mL/h).</li>
+        <li><b>Aplicaciones clínicas:</b> hospitalización pediátrica, urgencias, rehidratación de mantenimiento tras corregir déficits agudos, soporte cuando no hay tolerancia oral plena y referencia base en quemados.</li>
+        <li><b>Precauciones y ajustes:</b> no es una cifra rígida; en neonatos o prematuros, cardiopatías, insuficiencia renal, SIADH, meningitis, neumonía grave o fiebre/hipermetabolismo suele requerirse restricción o ajuste de volumen y electrolitos.</li>
+      </ul>
 
+      <table>
+        <thead>
+          <tr>
+            <th>Tramo de peso</th>
+            <th>Regla diaria (Holliday-Segar)</th>
+            <th>Regla horaria (4-2-1)</th>
+            <th>Ejemplo acumulado (24 h)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Primeros 10 kg (0–10 kg)</b></td>
+            <td>100 mL/kg/día</td>
+            <td>4 mL/kg/h</td>
+            <td>Hasta 1 000 mL/día (40 mL/h)</td>
+          </tr>
+          <tr>
+            <td><b>Siguientes 10 kg (11–20 kg)</b></td>
+            <td>+50 mL/kg/día</td>
+            <td>+2 mL/kg/h</td>
+            <td>Hasta 1 500 mL/día (60 mL/h)</td>
+          </tr>
+          <tr>
+            <td><b>Cada kg adicional (&gt;20 kg)</b></td>
+            <td>+20 mL/kg/día</td>
+            <td>+1 mL/kg/h</td>
+            <td>1 500 mL + 20 mL × (kg − 20)</td>
+          </tr>
+        </tbody>
+      </table>
+    `
+  },  
+'dlc-wood-downes-ferres': {
+    title: 'Escala de Wood-Downes-Ferrés',
+    html: `
+      <h3>ESCALA DE WOOD-DOWNES-FERRÉS</h3>
+      <p>La escala de Wood-Downes-Ferrés es una modificación clínica de la escala de Wood-Downes utilizada para estimar la gravedad de la bronquiolitis aguda sin depender de gases arteriales. Suma 6 parámetros con un rango total de 0 a 14 puntos.</p>
+
+      <h4>Tabla de puntuación</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Parámetro</th>
+            <th>0 puntos</th>
+            <th>1 punto</th>
+            <th>2 puntos</th>
+            <th>3 puntos</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Sibilancias</b></td>
+            <td>No</td>
+            <td>Final de la espiración</td>
+            <td>Toda la espiración</td>
+            <td>Inspiración y espiración</td>
+          </tr>
+          <tr>
+            <td><b>Tiraje</b></td>
+            <td>No</td>
+            <td>Subcostal / intercostal inferior</td>
+            <td>Lo anterior + supraclavicular + aleteo nasal</td>
+            <td>Lo anterior + intercostal superior + supraesternal</td>
+          </tr>
+          <tr>
+            <td><b>Entrada de aire</b></td>
+            <td>Buena, simétrica</td>
+            <td>Regular, simétrica</td>
+            <td>Muy disminuida</td>
+            <td>Tórax silente (ausencia de sibilancias)</td>
+          </tr>
+          <tr>
+            <td><b>Cianosis</b></td>
+            <td>No</td>
+            <td>Sí</td>
+            <td>—</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td><b>Frecuencia respiratoria</b></td>
+            <td>&lt; 30 rpm</td>
+            <td>31–45 rpm</td>
+            <td>46–60 rpm</td>
+            <td>&gt; 60 rpm</td>
+          </tr>
+          <tr>
+            <td><b>Frecuencia cardíaca</b></td>
+            <td>&lt; 120 lpm</td>
+            <td>&gt; 120 lpm</td>
+            <td>—</td>
+            <td>—</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Interpretación orientativa</h4>
+      <ul>
+        <li><b>1–3 puntos:</b> crisis o dificultad respiratoria leve.</li>
+        <li><b>4–7 puntos:</b> moderada (suele requerir observación estrecha, soporte y valorar ingreso según contexto/factores de riesgo).</li>
+        <li><b>8–14 puntos:</b> grave (alto riesgo de insuficiencia respiratoria; valorar unidad de cuidados intensivos pediátricos).</li>
+      </ul>
+    `
+  },
+  'dlc-kanawati-mclaren': {
+    title: 'Índice de Kanawati y McLaren',
+    html: `
+      <h3>ÍNDICE DE KANAWATI Y MCLAREN</h3>
+      <p><b>Evaluación antropométrica rápida del estado nutricional pediátrico.</b> El Índice de Kanawati y McLaren es un indicador antropométrico simplificado diseñado para la evaluación del estado nutricional y la detección precoz de desnutrición proteico-calórica en lactantes y niños en edad preescolar y escolar temprana. Su principal valor clínico radica en que no requiere conocer la edad exacta del paciente, lo que lo convierte en una herramienta ideal para tamizajes en salud comunitaria o zonas rurales.</p>
+
+      <h4>Ecuación matemática</h4>
+      <p><b>Fórmula del índice:</b> IKM = Perímetro Braquial (cm) ÷ Perímetro Cefálico (cm). Nota: En algunas variantes de campo se utiliza el Perímetro Torácico en el denominador, aunque la norma estándar utiliza el Cefálico.</p>
+
+      <h4>Criterios de clasificación nutricional</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Valor del índice (IKM)</th>
+            <th>Clasificación nutricional</th>
+            <th>Significado clínico</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>&gt; 0.31</b></td>
+            <td>Eutrófico / Normal</td>
+            <td>Masa muscular y reserva adiposa adecuadas para la estructura ósea.</td>
+          </tr>
+          <tr>
+            <td><b>0.28–0.31</b></td>
+            <td>Desnutrición Leve</td>
+            <td>Déficit incipiente de masa magra/grasa; requiere seguimiento nutricional.</td>
+          </tr>
+          <tr>
+            <td><b>0.25–0.279</b></td>
+            <td>Desnutrición Moderada</td>
+            <td>Compromiso moderado de reservas tisulares; requiere intervención dietética.</td>
+          </tr>
+          <tr>
+            <td><b>&lt; 0.25</b></td>
+            <td>Desnutrición Grave</td>
+            <td>Atrofia muscular e hipoplasia de tejido graso severa; alto riesgo de morbimortalidad.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>Técnica de medición y procedimiento</h4>
+      <ol>
+        <li>
+          <b>Perímetro Braquial (PB)</b>
+          <ul>
+            <li><b>Posición:</b> Brazo izquierdo relajado, colgando libremente.</li>
+            <li><b>Punto medio:</b> Medir entre el acromion (hombro) y el olecranon (codo).</li>
+            <li><b>Ajuste:</b> Colocar la cinta métrica inextensible sin ejercer presión sobre la piel.</li>
+          </ul>
+        </li>
+        <li>
+          <b>Perímetro Cefálico (PC)</b>
+          <ul>
+            <li><b>Referencia:</b> Rodear la cabeza con la cinta pasando por el punto máximo del occipucio.</li>
+            <li><b>Frontal:</b> Pasar por encima de la cresta supraorbitaria (entrecejo/cejas).</li>
+            <li><b>Lectura:</b> Ajustar firmemente para comprimir el cabello y registrar el valor máximo en cm.</li>
+          </ul>
+        </li>
+      </ol>
+
+      <h4>Ventajas en salud pública pediátrica</h4>
+      <p>Al basarse en la relación proporcional entre un segmento dependiente de la masa muscular (PB) y un segmento con crecimiento óseo más estable (PC), el índice es prácticamente independiente de la edad entre los 3 meses y los 4 años. Esto evita sesgos comunes causados por la falta de registros de nacimiento o imprecisiones en la fecha de nacimiento del infante.</p>
+    `
+  },
 });

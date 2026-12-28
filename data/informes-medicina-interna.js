@@ -7668,4 +7668,38 @@ Object.assign(window.informes, {
     <p>En nutrición y ejercicio, se recomienda mantener una alimentación equilibrada (valorando dieta cetogénica solo bajo supervisión médica estricta cuando esté indicada) y realizar actividad física regular adaptada a cada persona</p>
   `
 },
+  'dlc-bomba-continua-insulina': {
+    title: 'Cálculo de bomba continua de insulina',
+    html: `
+      <h3>CÁLCULO DE BOMBA CONTINUA DE INSULINA</h3>
+
+      <h4>Hidratación inicial</h4>
+      <ul>
+        <li><b>Solución salina (0,9%):</b> Administrar de 15 a 20 ml/kg durante la primera hora.</li>
+      </ul>
+
+      <h4>Dosis de insulina (cristalina)</h4>
+      <ul>
+        <li><b>Bolo inicial:</b> 0,1 UI/kg.</li>
+        <li>
+          <b>Infusión continua:</b>
+          <ul>
+            <li><b>CAD (Cetoacidosis Diabética):</b> 0,1 UI/kg/hora.</li>
+            <li><b>EHH (Estado Hiperglucémico Hiperosmolar):</b> 0,05 UI/kg/hora.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h4>Dilución y ajuste</h4>
+      <p>Diluir la concentración basada en el peso del paciente en 100ml de Solución salina fisiológica 0.9%</p>
+      <p><b>Ejemplo:</b> Paciente pesa 70kg (70kg x 0.1UI/ h= 7UI/hora) en 100ml</p>
+      <p>por cada 1ml se pasan 0.07UI, por cada 10ml se pasan 0.7UI</p>
+
+      <h4>Precauciones</h4>
+      <ul>
+        <li>Monitorear de cerca los electrolitos (especialmente potasio).</li>
+        <li>Evitar descensos demasiado rápidos de la glucemia para prevenir edema cerebral.</li>
+      </ul>
+    `
+  },
 });
